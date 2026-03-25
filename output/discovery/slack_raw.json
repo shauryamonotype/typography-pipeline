@@ -1,0 +1,398 @@
+{
+  "brand": "Slack",
+  "source_file": "slack_2020_text.json",
+  "extraction_date": "2026-03-23",
+  "typography_rules": [
+    {
+      "what": "Larsseit is the headline typeface for Slack",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "headlines",
+      "verbatim": "Slack headlines are set in Larsseit."
+    },
+    {
+      "what": "Larsseit has 12 weights: Thin, Thin Italic, Light, Light Italic, Regular, Regular Italic, Medium, Medium Italic, Bold, Bold Italic, Extrabold, Extrabold Italic",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "headlines",
+      "verbatim": "Thin / Thin Italic / Light / Light Italic / Regular / Regular Italic / Medium / Medium Italic / Bold / Bold Italic / Extrabold / Extrabold Italic"
+    },
+    {
+      "what": "Larsseit headings must use optical kerning in print/embedded collateral",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "headlines",
+      "verbatim": "When using Larsseit to create headings on embedded or printed collateral for Slack, always typeset it with optical kerning"
+    },
+    {
+      "what": "Larsseit headings must have tracking set to 0 in print/embedded collateral",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "headlines",
+      "verbatim": "set the tracking to 0"
+    },
+    {
+      "what": "Larsseit headings must be set in sentence case",
+      "specificity": "exact",
+      "category": "casing",
+      "applies_to": "headlines",
+      "verbatim": "set in sentence case"
+    },
+    {
+      "what": "Larsseit headings must not be set in all caps",
+      "specificity": "negative",
+      "category": "casing",
+      "applies_to": "headlines",
+      "verbatim": "Do not set in all caps or all lowercase."
+    },
+    {
+      "what": "Larsseit headings must not be set in all lowercase",
+      "specificity": "negative",
+      "category": "casing",
+      "applies_to": "headlines",
+      "verbatim": "Do not set in all caps or all lowercase."
+    },
+    {
+      "what": "Larsseit web headings: letter-spacing -1px for smaller headlines",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "headlines",
+      "verbatim": "When using Larsseit to typeset headings on the web, set the letter spacing to -1px for smaller headlines and -2px for larger headlines."
+    },
+    {
+      "what": "Larsseit web headings: letter-spacing -2px for larger headlines",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "headlines",
+      "verbatim": "set the letter spacing to -1px for smaller headlines and -2px for larger headlines."
+    },
+    {
+      "what": "Slack Circular is the body/paragraph typeface",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "body copy",
+      "verbatim": "Typeset all text and paragraph text in Slack Circular."
+    },
+    {
+      "what": "Slack Circular has 8 weights: Book, Book Italic, Medium, Medium Italic, Bold, Bold Italic, Black, Black Italic",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "body copy",
+      "verbatim": "Book / Book Italic / Medium / Medium Italic / Bold / Bold Italic / Black / Black Italic"
+    },
+    {
+      "what": "Slack Circular in print/embedded: optical kerning required",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "body copy",
+      "verbatim": "When using Slack Circular to set text on embedded or printed collateral for Slack, always typeset it with optical kerning"
+    },
+    {
+      "what": "Slack Circular in print/embedded: tracking set to -10",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "body copy",
+      "verbatim": "set the tracking to -10"
+    },
+    {
+      "what": "Slack Circular must be set in title case or sentence case (as determined by content)",
+      "specificity": "exact",
+      "category": "casing",
+      "applies_to": "body copy",
+      "verbatim": "set in title case or sentence case (as determined by the content)"
+    },
+    {
+      "what": "Slack Circular must not be set in all caps",
+      "specificity": "negative",
+      "category": "casing",
+      "applies_to": "body copy",
+      "verbatim": "Do not set in all caps or all lowercase."
+    },
+    {
+      "what": "Slack Circular must not be set in all lowercase",
+      "specificity": "negative",
+      "category": "casing",
+      "applies_to": "body copy",
+      "verbatim": "Do not set in all caps or all lowercase."
+    },
+    {
+      "what": "Slack Circular web: letter-spacing 0px for normal paragraphs",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "body copy",
+      "verbatim": "When using Slack Circular to typeset text on the web, set the letter spacing to 0px for normal paragraphs and -0.2px for hero paragraphs."
+    },
+    {
+      "what": "Slack Circular web: letter-spacing -0.2px for hero paragraphs",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "body copy",
+      "verbatim": "set the letter spacing to 0px for normal paragraphs and -0.2px for hero paragraphs."
+    },
+    {
+      "what": "H1: Larsseit Bold, 36pt/38pt leading",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "H1",
+      "verbatim": "H1 Larsseit Bold, 36/38"
+    },
+    {
+      "what": "H2: Larsseit Bold, 24pt/28pt leading",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "H2",
+      "verbatim": "H2 Larsseit Bold, 24/28"
+    },
+    {
+      "what": "H3: Larsseit Bold, 18pt/21pt leading",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "H3",
+      "verbatim": "H3 Larsseit Bold, 18/21"
+    },
+    {
+      "what": "H4: Larsseit Bold, 12pt/15pt leading",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "H4",
+      "verbatim": "H4 Larsseit Bold, 12/15"
+    },
+    {
+      "what": "Pull Quote: Larsseit Thin, 18pt/21pt leading",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "pull quotes",
+      "verbatim": "Pull Quote Larsseit Thin, 18/21"
+    },
+    {
+      "what": "Body paragraph (P): Circular Book, Style Set 2, Optical Kerning, -10 Tracking, 7pt/9pt leading",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "body copy",
+      "verbatim": "P Circular Book, Style Set 2, Optical Kerning, -10 Tracking 7/9"
+    },
+    {
+      "what": "Hero paragraph: Circular Book, Style Set 2, Optical Kerning, -10 Tracking, 10pt/14pt leading",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "hero paragraphs",
+      "verbatim": "Hero P Circular Book, Style Set 2, Optical Kerning, -10 Tracking 10/14"
+    },
+    {
+      "what": "CTA Text: Circular Bold, Style Set 2, Optical Kerning, +20 Tracking, 7pt/9pt leading",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "CTA text",
+      "verbatim": "CTA Text Circular Bold, Style Set 2, Optical Kerning, +20 Tracking 7/9"
+    },
+    {
+      "what": "Attribution: Circular Bold / Book Italic, 7pt/9pt leading",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "attribution text",
+      "verbatim": "Attribution Circular Bold/ Book Italic, 7/9"
+    },
+    {
+      "what": "Quote Mark: Circular Book, 36pt",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "quote marks",
+      "verbatim": "Quote Mark Circular Book, 36"
+    },
+    {
+      "what": "Style Set 2 is used for Circular body text and CTA text",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "body copy",
+      "verbatim": "Style Set 2"
+    },
+    {
+      "what": "Logotype is set in Hellix Bold",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "logo",
+      "verbatim": "The Slack logo is composed of an octothorpe and a logotype set in Hellix Bold."
+    },
+    {
+      "what": "Do not re-create the logo using any other typeface",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "logo",
+      "verbatim": "Do not re-create using any other typeface"
+    },
+    {
+      "what": "Do not outline the logotype",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "logo",
+      "verbatim": "Do not outline logotype"
+    },
+    {
+      "what": "Primary lockup entity name: lowercase, Hellix Regular, optical kerning, -10 tracking",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "primary lockup entity name",
+      "verbatim": "The name should appear in lowercase, typeset in Hellix regular, optical kerning, with -10 tracking."
+    },
+    {
+      "what": "Primary lockup entity name set in lowercase",
+      "specificity": "exact",
+      "category": "casing",
+      "applies_to": "primary lockup entity name",
+      "verbatim": "The name should appear in lowercase"
+    },
+    {
+      "what": "Secondary lockup entity name: lowercase, Hellix Regular, optical kerning, -10 tracking",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "secondary lockup entity name",
+      "verbatim": "The name should appear in lowercase, typeset in Hellix regular, optical kerning, with -10 tracking."
+    },
+    {
+      "what": "Secondary lockup entity name set in lowercase",
+      "specificity": "exact",
+      "category": "casing",
+      "applies_to": "secondary lockup entity name",
+      "verbatim": "The name should appear in lowercase"
+    },
+    {
+      "what": "Use only black or white text on core colors; combinations are accessibility-approved",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "Use only black or white text on core colors as outlined on the right. Do not interchange the use of black and white text according to preference, as these color combinations are specifically approved for accessibility."
+    },
+    {
+      "what": "Do not use secondary colors for text; use only black or white text on secondary color backgrounds",
+      "specificity": "negative",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "Do not use secondary colors for text. Use only black or white text as outlined on the right."
+    },
+    {
+      "what": "Never typeset small blue text on aubergine background",
+      "specificity": "negative",
+      "category": "color",
+      "applies_to": "small text",
+      "verbatim": "Never typeset small blue text on aubergine."
+    },
+    {
+      "what": "Blue text on aubergine is reserved only for larger headline typography",
+      "specificity": "qualitative",
+      "category": "color",
+      "applies_to": "headlines",
+      "verbatim": "Instead, reserve blue text on aubergine backgrounds only for larger headline typography."
+    },
+    {
+      "what": "Japanese brand font is Tazugane; Noto Sans for app/UI; M PLUS 1p for Google Slides",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "Japanese localization",
+      "verbatim": "Tazugane is our brand font for Japan, Noto Sans is used for the Slack App/UI and M PLUS 1 p is used for Google Slides."
+    },
+    {
+      "what": "Japanese font size is 15% smaller than English",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "Japanese localization",
+      "verbatim": "Font size is 15% smaller than English."
+    },
+    {
+      "what": "Portuguese, Spanish, French, German font size is 10% smaller than English, allowing for 20-30% more characters",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "Portuguese/Spanish/French/German localization",
+      "verbatim": "Font size is 10% smaller than English, allowing for 20-30% more characters."
+    },
+    {
+      "what": "Video lower thirds: names in Larsseit Bold, titles in Slack Circular Book",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "video lower thirds",
+      "verbatim": "Names should be set in Larsseit bold, titles in Slack Circular book"
+    },
+    {
+      "what": "Video lower thirds background at 80% opacity",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "video lower thirds",
+      "verbatim": "backgrounds set to 80% opacity"
+    },
+    {
+      "what": "Google Slides converted to Keynote/PowerPoint: use Larsseit throughout for headlines and body text",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "presentations (converted from G Slides)",
+      "verbatim": "If converting G Slides to Keynote or PowerPoint, use Larsseit throughout for headlines and body text."
+    },
+    {
+      "what": "Presentations originating in Keynote/PowerPoint follow regular brand font guidelines (Larsseit for headlines, Circular for body)",
+      "specificity": "qualitative",
+      "category": "font choice",
+      "applies_to": "presentations (native Keynote/PowerPoint)",
+      "verbatim": "If the presentation originates in Keynote or PowerPoint, follow regular brand font guidelines."
+    },
+    {
+      "what": "Copyright marking font size cannot be smaller than 7pts",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "copyright/legal text",
+      "verbatim": "Font size cannot be smaller than 7 pts."
+    },
+    {
+      "what": "Disclaimer text must be minimum 15pt and minimum 80% opacity in black or white or in color",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "disclaimer text on API-connected websites",
+      "verbatim": "Text should be a minimum of 15pt. and a minimum of 80% opacity in black or white or in color"
+    },
+    {
+      "what": "Do not imitate Slack typefaces as part of trade dress",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "third-party usage",
+      "verbatim": "Do not use or imitate the distinctive \"look and feel\" of Slack or other identifiable and unique visual elements of the Slack brand assets, Slack software or www.slack.com website, including (but not limited to) the color combinations, graphics, sounds, icons, typefaces or other stylization"
+    },
+    {
+      "what": "Larsseit and Slack Circular are a paired type system: Larsseit for headlines, Circular for body",
+      "specificity": "exact",
+      "category": "pairing",
+      "applies_to": "all text",
+      "verbatim": "Slack headlines are set in Larsseit. / Typeset all text and paragraph text in Slack Circular."
+    },
+    {
+      "what": "Heading hierarchy uses only Larsseit Bold for all heading levels (H1-H4)",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "headlines",
+      "verbatim": "H1 Larsseit Bold, 36/38 / H2 Larsseit Bold, 24/28 / H3 Larsseit Bold, 18/21 / H4 Larsseit Bold, 12/15"
+    },
+    {
+      "what": "CTA text uses expanded tracking (+20) unlike body text (-10)",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "CTA text",
+      "verbatim": "CTA Text Circular Bold, Style Set 2, Optical Kerning, +20 Tracking 7/9"
+    }
+  ],
+  "meta": {
+    "brand_name": "Slack",
+    "document_type": "Brand Guidelines (Design elements)",
+    "how_detailed_is_typography_section": "comprehensive",
+    "estimated_pages_on_typography": 5,
+    "notable_absences": [
+      "No responsive/breakpoint-specific type scale provided",
+      "No line-length or measure recommendations",
+      "No paragraph spacing or margin specifications",
+      "No text alignment rules (left, center, justified) specified",
+      "No guidance on underline, strikethrough, or other text decorations",
+      "No specific web font fallback stack defined",
+      "No dark mode or theme-variant typography adjustments",
+      "No guidance on superscript, subscript, or footnote styling",
+      "No explicit typographic scale ratio (e.g., modular scale) mentioned",
+      "Boundary between 'smaller' and 'larger' web headlines for letter-spacing is not defined",
+      "No minimum or maximum font sizes for web specified (only print specimen shown)",
+      "No link or hyperlink text styling rules"
+    ]
+  }
+}

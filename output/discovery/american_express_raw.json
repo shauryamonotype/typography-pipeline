@@ -1,0 +1,336 @@
+{
+  "typography_data_points": [
+    {
+      "what": "Brand typography consists of two fonts: sans serif 'Benton Sans' and serif 'Guardian'",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "The brand typography is comprised of the san serif font \"Benton Sans\" and the serif font \"Guardian\"."
+    },
+    {
+      "what": "Benton Sans is the designated sans serif typeface",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "the san serif font \"Benton Sans\""
+    },
+    {
+      "what": "Guardian is the designated serif typeface",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "the serif font \"Guardian\""
+    },
+    {
+      "what": "The two brand fonts may be used in four combinations (specific combinations not enumerated in this document)",
+      "specificity": "qualitative",
+      "category": "pairing",
+      "applies_to": "all text",
+      "verbatim": "These two fonts may be used in four combinations."
+    },
+    {
+      "what": "Only Benton Sans or Guardian may be used for Centurion Line or Cobranded American Express-led communications",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "Use only Benton Sans or Guardian fonts for Centurion Line or Cobranded American Express-led communications."
+    },
+    {
+      "what": "Brand typography is mandatory when the communications piece includes copy (for Centurion Line and American Express Cobrand-led communications only)",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "If the communications piece includes copy, use only the brand typography."
+    },
+    {
+      "what": "Script typefaces are prohibited except in the tagline",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "Use script except in the tagline."
+    },
+    {
+      "what": "Do not use a different font for the tagline",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "tagline",
+      "verbatim": "Don't \u2013 Use a different font"
+    },
+    {
+      "what": "Do not use a different font for 'live life' portion of the tagline",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "tagline",
+      "verbatim": "Don't \u2013 Use a different font for 'live life'"
+    },
+    {
+      "what": "Tagline minimum cap-height is .05 inches or 7 pixels",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "tagline",
+      "verbatim": "the tagline files should not be used in sizes smaller than a .05\" or 7 pixels Cap-height."
+    },
+    {
+      "what": "Tagline cap-height is measured by the height of a single line of capital letters",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "tagline",
+      "verbatim": "The Cap-height is determined by the height of a single line of capital letters."
+    },
+    {
+      "what": "Taglines have no maximum scale limit",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "tagline",
+      "verbatim": "The Taglines have no maximum scale limit."
+    },
+    {
+      "what": "Primary tagline orientation is horizontal; alternate stacked (three-line vertical) version available for limited-space applications",
+      "specificity": "exact",
+      "category": "alignment",
+      "applies_to": "tagline",
+      "verbatim": "The primary tagline files are horizontal. However, an alternate stacked version can be used in limited-space applications."
+    },
+    {
+      "what": "Single-line tagline configuration is always preferred over stacked",
+      "specificity": "qualitative",
+      "category": "alignment",
+      "applies_to": "tagline",
+      "verbatim": "The single-line configuration is always preferred, when possible."
+    },
+    {
+      "what": "Tagline files should never be recreated or modified",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "tagline",
+      "verbatim": "The tagline files should never be recreated or modified. To maintain consistency and brand integrity, please use only the files supplied."
+    },
+    {
+      "what": "Tagline must only use approved brand colors",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "tagline",
+      "verbatim": "Don't \u2013 Use a color not from the final core colors"
+    },
+    {
+      "what": "Tagline uses only the sizes and colors as specified",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "tagline",
+      "verbatim": "Use only the sizes and colors, as specified."
+    },
+    {
+      "what": "Tagline can be placed on imagery as long as maximum legibility is maintained",
+      "specificity": "qualitative",
+      "category": "restrictions",
+      "applies_to": "tagline",
+      "verbatim": "The taglines can be placed on imagery as long as they maintain maximum legibility."
+    },
+    {
+      "what": "Horizontal tagline lock-up with Blue Box: 1/3 X space between tagline and Blue Box, 1/6 X cap-height, tagline centered to Blue Box (where X = height of Blue Box)",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "tagline",
+      "verbatim": "Where X = the height of the Blue Box: 1/3 \"X\" space between \"don't\" and the Blue Box; 1/6 \"X\" cap-height; \"don't\" centered to Blue Box."
+    },
+    {
+      "what": "Alternate tagline lock-up with Blue Box: 1/5 X space between tagline and Blue Box, 1/9 X cap-height, tagline centered to Blue Box (where X = height of Blue Box)",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "tagline",
+      "verbatim": "Where X = the height of the Blue Box: 1/5 \"X\" space between \"Don't\" and the Blue Box; 1/9 \"X\" Cap-height; tagline configuration centered to Blue Box."
+    },
+    {
+      "what": "Logotype clearspace is 3X where X equals the cap-height of the logotype",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "logotype",
+      "verbatim": "Clearspace is 3X (X = Cap-height of logotype)"
+    },
+    {
+      "what": "Maintain at least 3 X (where X = cap-height of logotype) between the logotype and any accompanying element",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "logotype",
+      "verbatim": "Maintain at least 3 \"X\" (where X = Cap-height of the logotype) between the logotype and any accompanying element."
+    },
+    {
+      "what": "Blue Box logo clearspace is 1/3 X where X equals the height of the Blue Box logo",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "logo",
+      "verbatim": "Clearspace is 1/3 X (X = height of Blue Box)"
+    },
+    {
+      "what": "Maintain at least 1/3 X (where X = height of Blue Box logo) between the logo and any accompanying element",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "logo",
+      "verbatim": "Maintain at least 1/3 \"X\" (where X = height of the Blue Box logo) between the logo and any accompanying element."
+    },
+    {
+      "what": "American Express logotype in Relationship Device is hand-drawn and must always be fully visible, never cropped",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "logotype",
+      "verbatim": "A hand-drawn asset that matches the expressiveness of the Relationship Device. It should always be fully visible and never cropped."
+    },
+    {
+      "what": "Customer and business names in the Relationship Device should be customized per execution to match gender and diversity of featured person",
+      "specificity": "qualitative",
+      "category": "hierarchy",
+      "applies_to": "names in Relationship Device",
+      "verbatim": "Names should be customized per execution to match the gender and diversity of the featured person."
+    },
+    {
+      "what": "The Blue Box logo should not be used as inline text or as part of a sentence",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "logo as text",
+      "verbatim": "DO NOT use the Blue Box as text, for example, as part of a sentence instead of the words \"American Express\""
+    },
+    {
+      "what": "Words 'American Express' within the Blue Box logo must be legible when the Card is reproduced",
+      "specificity": "qualitative",
+      "category": "sizing",
+      "applies_to": "card art text",
+      "verbatim": "Make sure the words \"American Express\" within the Blue Box logo are legible when the Card is reproduced."
+    },
+    {
+      "what": "Images should be uncluttered to maximize legibility of advertising elements including headline and body copy",
+      "specificity": "qualitative",
+      "category": "hierarchy",
+      "applies_to": "headlines and body copy",
+      "verbatim": "Images should be uncluttered to maximize legibility of advertising elements. Consider how the Relationship Device, headline + body copy, logo lockup will appear."
+    },
+    {
+      "what": "Brand color palette is comprised of a bright blue, deep blue, and a neutrals palette (applicable to typography color usage)",
+      "specificity": "qualitative",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "The brand color palette is comprised of a bright blue, deep blue, and a neutrals palette."
+    },
+    {
+      "what": "Do not use colors other than approved brand colors except in photography or illustration (not applicable for Blue Box Line)",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "Use colors other than the approved brand colors, except in photography or illustration. Not applicable for Blue Box Line."
+    },
+    {
+      "what": "Do not alter brand elements in any way",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "Alter the elements in any way."
+    },
+    {
+      "what": "Mock cards can print or emboss 'Your Name Here' or 'Cardmember Name' in the name field",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "card name field text",
+      "verbatim": "Print \u2013 or for plastic, can be embossed \u2013 \"Your Name Here\" or \"Cardmember Name\" in the name field."
+    },
+    {
+      "what": "Mock cards must include disclaimer text such as 'SAMPLE', 'VOID', 'This is not an actual charge/credit card' or 'This is not a valid charge/credit card'",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "card disclaimer text",
+      "verbatim": "Either on the face (bottom or side) or on the card back, include \"SAMPLE\", \"VOID\", \"This is not an actual charge/credit card\" or \"This is not a valid charge/credit card\"."
+    },
+    {
+      "what": "Tagline is mandatory on promotional, offering, and advertising pieces for Centurion Line and American Express Cobrand-led communications",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "tagline",
+      "verbatim": "On promotional, offering, and advertising pieces the Tagline is a mandatory element."
+    },
+    {
+      "what": "Tagline can be eliminated in transactional/informational pieces where it is too promotional or unnecessary, or in space-limited situations",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "tagline",
+      "verbatim": "In transactional or informational pieces where the tagline is too promotional or unnecessary, or in situations with space limitations, the tagline can be eliminated."
+    },
+    {
+      "what": "Do not use tagline in communications that are not promotional",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "tagline",
+      "verbatim": "Use the tagline in communications that are not promotional."
+    },
+    {
+      "what": "Do not lock up issuer logo with tagline horizontally",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "tagline",
+      "verbatim": "Don't \u2013 Lock up Issuer logo with tagline horizontally"
+    },
+    {
+      "what": "Maintain clear space around the tagline; do not lock up issuer logo with tagline",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "tagline",
+      "verbatim": "Don't \u2013 Lock up Issuer logo with tagline. Maintain clear space around the tagline"
+    },
+    {
+      "what": "Do not use tagline over images with busy backgrounds",
+      "specificity": "qualitative",
+      "category": "restrictions",
+      "applies_to": "tagline",
+      "verbatim": "Don't \u2013 Use over an image with a busy background"
+    },
+    {
+      "what": "Logotype can be used in place of Blue Box logo where applicable",
+      "specificity": "qualitative",
+      "category": "hierarchy",
+      "applies_to": "logotype",
+      "verbatim": "The logotype may be used in place of the Blue Box logo, where applicable."
+    },
+    {
+      "what": "Logo can be used smaller to complement the logotype",
+      "specificity": "qualitative",
+      "category": "hierarchy",
+      "applies_to": "logo and logotype",
+      "verbatim": "the logo can still be used smaller, to complement the logotype."
+    },
+    {
+      "what": "Blue Box logo minimum height for small scale: .325 inches or 40 pixels",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "logo",
+      "verbatim": "Minimum height of SMALL scale logo: .325\" or 40 pixels"
+    },
+    {
+      "what": "Alternate Blue Box logo minimum height for extra small scale: .175 inches or 22 pixels",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "logo alternate",
+      "verbatim": "Minimum height of EXTRA SMALL scale logo: .175\" or 22 pixels"
+    }
+  ],
+  "meta": {
+    "brand_name": "American Express",
+    "document_type": "Communication Guidelines (June 2018)",
+    "how_detailed_is_typography_section": "minimal",
+    "estimated_pages_on_typography": 1,
+    "notable_absences": [
+      "No specific font weights or styles listed (e.g., Bold, Regular, Light)",
+      "No font size specifications for headlines, body copy, or subheadings",
+      "No line-height or leading specifications",
+      "No letter-spacing or tracking specifications",
+      "No detailed type hierarchy system (H1/H2/H3/body/caption sizes)",
+      "No paragraph spacing or indent rules",
+      "No web/digital-specific font fallback stack",
+      "No specific color hex/RGB/PMS values for text (only qualitative description of bright blue, deep blue, neutrals)",
+      "No contrast ratio or accessibility requirements for text",
+      "No casing rules for headlines or body copy beyond tagline usage",
+      "The four allowed Benton Sans + Guardian combinations are referenced but not enumerated in this document",
+      "No alignment rules for body copy or headlines (left, center, justified)",
+      "No maximum line length or character count guidance",
+      "No responsive/breakpoint-based typography scaling rules",
+      "No guidance on Benton Sans or Guardian specific weights, italics, or OpenType features",
+      "Document references a separate 'Visual Identity Guidelines' for detailed specifications not included here"
+    ]
+  }
+}

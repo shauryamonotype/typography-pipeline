@@ -1,0 +1,481 @@
+{
+  "typography_rules": [
+    {
+      "what": "Adobe Clean is the corporate typeface",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "ADOBE'S CORPORATE TYPEFACE IS ADOBE CLEAN."
+    },
+    {
+      "what": "Adobe Clean is proprietary and not available for license or partner use",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "Adobe Clean is proprietary to Adobe. It is not available for license to the general public or for partners to use."
+    },
+    {
+      "what": "Adobe Clean is NOT available for partner use",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "Adobe Clean is NOT available for partner use."
+    },
+    {
+      "what": "Auto or metric kerning is recommended for Adobe Clean",
+      "specificity": "qualitative",
+      "category": "spacing",
+      "applies_to": "all text",
+      "verbatim": "Auto or metric kerning is recommended. Please follow the guidelines on the right for tracking at various sizes."
+    },
+    {
+      "what": "Tracking value for 4pt is +20",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "all text",
+      "verbatim": "Point Size 4 Tracking +20"
+    },
+    {
+      "what": "Tracking value for 5pt is +16",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "all text",
+      "verbatim": "Point Size 5 Tracking +16"
+    },
+    {
+      "what": "Tracking value for 6pt is +12",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "all text",
+      "verbatim": "Point Size 6 Tracking +12"
+    },
+    {
+      "what": "Tracking value for 7pt is +8",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "all text",
+      "verbatim": "Point Size 7 Tracking +8"
+    },
+    {
+      "what": "Tracking value for 8pt is +4",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "all text",
+      "verbatim": "Point Size 8 Tracking +4"
+    },
+    {
+      "what": "Tracking value for 9pt through 12pt is 0",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "all text",
+      "verbatim": "Point Size 9 Tracking 0, 10 0, 11 0, 12 0"
+    },
+    {
+      "what": "Tracking value for 14pt is -3",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "all text",
+      "verbatim": "Point Size 14 Tracking -3"
+    },
+    {
+      "what": "Tracking value for 16pt is -4",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "all text",
+      "verbatim": "Point Size 16 Tracking -4"
+    },
+    {
+      "what": "Tracking value for 18pt is -5",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "all text",
+      "verbatim": "Point Size 18 Tracking -5"
+    },
+    {
+      "what": "Tracking value for 24pt is -6",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "all text",
+      "verbatim": "Point Size 24 Tracking -6"
+    },
+    {
+      "what": "Tracking value for 30pt is -8",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "all text",
+      "verbatim": "Point Size 30 Tracking -8"
+    },
+    {
+      "what": "Tracking value for 36pt is -8",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "all text",
+      "verbatim": "Point Size 36 Tracking -8"
+    },
+    {
+      "what": "Alternate glyphs available for lowercase g and numeral 1",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "Alternate glyphs are available for \"g\" or \"g\" and \"1\" or \"1.\""
+    },
+    {
+      "what": "Red color is reserved for the corporate logo; do not use as highlight color in text",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "The color red is reserved for the corporate logo; avoid using it as a highlight color in text."
+    },
+    {
+      "what": "Red should not be used as a primary color choice on any materials or as a text color",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "It shouldn't be used as a primary color choice on any materials or communications, or as a text color."
+    },
+    {
+      "what": "Adobe Clean available weights: Light, Light Italic, Regular, Italic, Bold, Bold Italic, SemiCondensed, SemiCondensed Italic, Bold SemiCondensed, Bold SemiCondensed Italic",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "Adobe Clean Light, Adobe Clean Light Italic, Adobe Clean Regular, Adobe Clean Italic, Adobe Clean Bold, Adobe Clean Bold Italic, Adobe Clean SemiCondensed, Adobe Clean SemiCondensed Italic, Adobe Clean Bold SemiCondensed, Adobe Clean Bold SemiCondensed Italic"
+    },
+    {
+      "what": "Adobe Clean supports all European languages including Greek, Russian, and Ukrainian",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "Adobe Clean supports all European languages, including Greek, Russian, and Ukrainian."
+    },
+    {
+      "what": "Adobe Clean Han supports Japanese, Korean, Simplified Chinese, and Traditional Chinese",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "Adobe Clean Han supports Japanese, Korean, Simplified Chinese, and Traditional Chinese."
+    },
+    {
+      "what": "Adobe Clean Serif is available by request for very lengthy content such as legal documents",
+      "specificity": "qualitative",
+      "category": "font choice",
+      "applies_to": "body copy",
+      "verbatim": "Should you have a specific need for a serif font, Adobe Clean Serif is available by request to brand@adobe.com. While it is rarely used, it can be considered for very lengthy content, such as legal documents."
+    },
+    {
+      "what": "When using fonts other than Adobe Clean, must use an Adobe font, preferably an Adobe original font",
+      "specificity": "qualitative",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "In these cases, always ensure you are using an Adobe font—and preferably an Adobe original font."
+    },
+    {
+      "what": "Using a font other than Adobe Clean requires approval from brand and creative services teams",
+      "specificity": "qualitative",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "In cases where you feel another font than Adobe Clean is necessary, please ensure you work with both the brand and creative services teams. E-mail brand@adobe.com with your request."
+    },
+    {
+      "what": "Non-Adobe-Clean fonts may only be used when a font becomes part of a graphical illustration in multimedia or campaign communication",
+      "specificity": "qualitative",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "In the rare instance that a font becomes part of a graphical illustration in a multimedia or campaign communication, it may become necessary to use a font other than Adobe Clean."
+    },
+    {
+      "what": "Logo wordmark uses Adobe Clean typeface (updated May 2014)",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "logo",
+      "verbatim": "As of May 2014, all versions of the logo have been updated so that \"Adobe\" is in our corporate typeface Adobe Clean."
+    },
+    {
+      "what": "Never change the font of the logo",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "logo",
+      "verbatim": "Never attempt to create the logo yourself, change the font, or alter the size or proportions."
+    },
+    {
+      "what": "Infographic marquee headline: 42-36px, Adobe Clean Light, 90% Black or white",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "headlines",
+      "verbatim": "Marquee headline 42 - 36px / Adobe Clean / Light 90% Black or white"
+    },
+    {
+      "what": "Infographic section headline: 26px, Adobe Clean Light, 90% Black, sentence case",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "headlines",
+      "verbatim": "Section headline Sentence case 26px / Adobe Clean / Light / 90% Black"
+    },
+    {
+      "what": "Infographic section paragraph: 12px, Adobe Clean Light, 50% Black",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "body copy",
+      "verbatim": "Section paragraph 12px / Adobe Clean / Light / 50% Black"
+    },
+    {
+      "what": "Infographic footnote/legal/copyright: 7px, Adobe Clean Light, 50% Black",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "legal text",
+      "verbatim": "Footnote / Legal / Copyright 7px / Adobe Clean / Light / 50% Black"
+    },
+    {
+      "what": "Infographic margin and section padding: 35px",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "all text",
+      "verbatim": "Margin and Section padding 35px"
+    },
+    {
+      "what": "Infographic section headline repeated spec: 26px, Adobe Clean Light, 90% Black, sentence case",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "headlines",
+      "verbatim": "Section headline Sentence case 26px / Adobe Clean Light / 90% Black"
+    },
+    {
+      "what": "Infographic section paragraph repeated spec: 12px, Adobe Clean Light, 50% Black",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "body copy",
+      "verbatim": "Section paragraph 12px / Adobe Clean Light / 50% Black"
+    },
+    {
+      "what": "All caps in titled graphs are acceptable in infographics",
+      "specificity": "qualitative",
+      "category": "casing",
+      "applies_to": "headlines",
+      "verbatim": "All caps in titled graphs are ok."
+    },
+    {
+      "what": "Clean Regular and Bold are acceptable for certain callouts in infographics",
+      "specificity": "qualitative",
+      "category": "font choice",
+      "applies_to": "callouts",
+      "verbatim": "Clean Regular and Bold are ok for certain callouts."
+    },
+    {
+      "what": "Section headlines use sentence case",
+      "specificity": "exact",
+      "category": "casing",
+      "applies_to": "headlines",
+      "verbatim": "Section headline Sentence case"
+    },
+    {
+      "what": "Visuals and type should not compete but support each other",
+      "specificity": "qualitative",
+      "category": "hierarchy",
+      "applies_to": "all text",
+      "verbatim": "Visuals and type should not compete, but support each other."
+    },
+    {
+      "what": "Present information hierarchically - know what is important and what is less important",
+      "specificity": "qualitative",
+      "category": "hierarchy",
+      "applies_to": "all text",
+      "verbatim": "Present information hierarchically—know what's important and what's less important."
+    },
+    {
+      "what": "Adding personality to headlines is encouraged to sidestep corporate jargon",
+      "specificity": "qualitative",
+      "category": "hierarchy",
+      "applies_to": "headlines",
+      "verbatim": "Adding some personality, especially to headlines is a clear way to sidestep corporate jargon."
+    },
+    {
+      "what": "Periods are used in most headlines on Adobe.com and in emails for extra emphasis",
+      "specificity": "exact",
+      "category": "punctuation",
+      "applies_to": "headlines",
+      "verbatim": "We use periods in most of our headlines on Adobe.com and in emails to give them extra emphasis."
+    },
+    {
+      "what": "No periods in Adobe.com page titles",
+      "specificity": "exact",
+      "category": "punctuation",
+      "applies_to": "page titles",
+      "verbatim": "Where we don't use them: Adobe.com page titles"
+    },
+    {
+      "what": "No periods in key benefit and feature description headings",
+      "specificity": "exact",
+      "category": "punctuation",
+      "applies_to": "subheadings",
+      "verbatim": "Where we don't use them: Key benefit and feature description headings"
+    },
+    {
+      "what": "No periods in buttons and calls to action",
+      "specificity": "exact",
+      "category": "punctuation",
+      "applies_to": "buttons/CTAs",
+      "verbatim": "Where we don't use them: Buttons and calls to action"
+    },
+    {
+      "what": "No periods in email subject lines",
+      "specificity": "exact",
+      "category": "punctuation",
+      "applies_to": "email subject lines",
+      "verbatim": "Where we don't use them: Subject lines in emails"
+    },
+    {
+      "what": "Display headings on Adobe.com have periods",
+      "specificity": "exact",
+      "category": "punctuation",
+      "applies_to": "headlines",
+      "verbatim": "The display heading has a period."
+    },
+    {
+      "what": "Key benefit blurbs and feature description headings are considered subheads and do not take periods",
+      "specificity": "exact",
+      "category": "punctuation",
+      "applies_to": "subheadings",
+      "verbatim": "Headings on key benefit blurbs and feature descriptions are considered subheads and do not take periods."
+    },
+    {
+      "what": "Third-party banner headlines also use periods, but CTAs do not",
+      "specificity": "exact",
+      "category": "punctuation",
+      "applies_to": "headlines",
+      "verbatim": "Third-party banner headlines also use periods. The call to action does not."
+    },
+    {
+      "what": "Do not alter the email signature font",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "email signatures",
+      "verbatim": "Aside from editing with your contact information, do not alter the layout in any way, including adding/changing colors, changing the font, etc."
+    },
+    {
+      "what": "Program badges use a consistent font across all programs",
+      "specificity": "qualitative",
+      "category": "font choice",
+      "applies_to": "program badges",
+      "verbatim": "But the overall design, including the font, remains the same for all programs."
+    },
+    {
+      "what": "Logotypes (product name styling) must be used consistently and not recreated",
+      "specificity": "qualitative",
+      "category": "restrictions",
+      "applies_to": "product names",
+      "verbatim": "Styling the names of our products consistently is an essential part of maintaining a unified Adobe brand identity."
+    },
+    {
+      "what": "The use of Adobe in red combined with product name in black has been discontinued for logotypes",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "product names",
+      "verbatim": "Note: The use of \"Adobe\" in red combined with the product name in black has been discontinued."
+    },
+    {
+      "what": "Product logotypes available in all black and all white only",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "product names",
+      "verbatim": "Logotypes are available in all black and all white. They may be used interchangeably based on the background color."
+    },
+    {
+      "what": "When incorporating type with corporate imagery, ensure all elements are distinct and legible against the image",
+      "specificity": "qualitative",
+      "category": "hierarchy",
+      "applies_to": "all text",
+      "verbatim": "When incorporating additional elements such as type or the Adobe logo with the imagery, ensure that all those elements are distinct and legible against the image."
+    },
+    {
+      "what": "Display type voice should speak peer to peer and focus on real-world value rather than technical features",
+      "specificity": "qualitative",
+      "category": "hierarchy",
+      "applies_to": "headlines",
+      "verbatim": "In display type, the voice should speak peer to peer and focus on real-world value rather than technical features."
+    },
+    {
+      "what": "Copyright and legal text may appear in small but still legible print",
+      "specificity": "qualitative",
+      "category": "sizing",
+      "applies_to": "legal text",
+      "verbatim": "Please include a copyright notice and attribution statement, which may appear in small, but still legible, print"
+    },
+    {
+      "what": "Infographic width options: 612px or 930px wide",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "infographic layout",
+      "verbatim": "612px or 930px (w) x varies (h)"
+    },
+    {
+      "what": "Adobe Clean font download asset ID is 200991",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "Adobe Clean: asset ID 200991"
+    },
+    {
+      "what": "Adobe Clean Han Japanese asset ID 212596, Korean 212597, Simplified Chinese 212598, Traditional Chinese 212599",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "CJK text",
+      "verbatim": "Adobe Clean Han: Japanese: asset ID 212596, Korean: asset ID 212597, Simplified Chinese: asset ID 212598, Traditional Chinese: asset ID 212599"
+    },
+    {
+      "what": "Design with clarity - communicate in the most straightforward and clean way",
+      "specificity": "qualitative",
+      "category": "hierarchy",
+      "applies_to": "all text",
+      "verbatim": "Design what you intend to communicate in the most straightforward and clean way."
+    },
+    {
+      "what": "Design succinctly - 10 clear words are better than 20 muddy ones",
+      "specificity": "qualitative",
+      "category": "hierarchy",
+      "applies_to": "all text",
+      "verbatim": "One clear graphic is better than a few abstract images. And 10 clear words are better than 20 muddy ones."
+    },
+    {
+      "what": "Be concise - if you cannot say it in 140 characters, be economical",
+      "specificity": "qualitative",
+      "category": "hierarchy",
+      "applies_to": "all text",
+      "verbatim": "If you can't say it in 140 characters... you get the point. Be economical. Say it once, say it well, and move on."
+    },
+    {
+      "what": "Limit superlatives and hyperbole in text",
+      "specificity": "qualitative",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "LIMIT SUPERLATIVES AND HYPERBOLE"
+    },
+    {
+      "what": "Voice uses one consistent voice regardless of audience",
+      "specificity": "qualitative",
+      "category": "hierarchy",
+      "applies_to": "all text",
+      "verbatim": "We use one voice, no matter who we are speaking to. There is a level of informality and personality that shouldn't change, no matter the audience. Content changes; voice doesn't."
+    }
+  ],
+  "meta": {
+    "brand_name": "Adobe",
+    "document_type": "Adobe Corporate Brand Internal Guidelines (dated 08 November 2018)",
+    "how_detailed_is_typography_section": "moderate",
+    "estimated_pages_on_typography": 3,
+    "notable_absences": [
+      "No specific line-height or leading values provided",
+      "No explicit heading hierarchy scale (H1-H6) defined outside infographics",
+      "No web/CSS font stack or fallback fonts specified",
+      "No minimum body text size defined for general use (only infographic specs given)",
+      "No maximum line length or measure guidelines",
+      "No paragraph spacing rules outside infographic margin/padding",
+      "No specific guidance on font weight usage for body vs. headlines outside infographics",
+      "No responsive or mobile-specific typography guidelines",
+      "No dark mode or accessibility contrast ratios for text",
+      "No specific letter-spacing values for uppercase/all-caps text",
+      "No guidance on underline or text decoration usage",
+      "Tracking table stops at 36pt - no values for larger display sizes",
+      "No font pairing rules beyond Adobe Clean + Adobe Clean Serif mention",
+      "No specific alignment rules (left, center, justified) documented"
+    ]
+  }
+}

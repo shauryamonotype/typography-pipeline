@@ -1,0 +1,174 @@
+[
+  {
+    "what": "Primary typeface is Uber Move, split into Uber Move Display and Uber Move Text",
+    "specificity": "exact",
+    "category": "font choice",
+    "applies_to": "all text",
+    "verbatim": "Uber Move is a key element in our brand. It works to maintain consistency, create clarity, and provide equity to the brand as a global leader in multi-modal transportation."
+  },
+  {
+    "what": "Uber Move Display is used for headlines and sub headlines",
+    "specificity": "exact",
+    "category": "font choice",
+    "applies_to": "headlines, subheadlines",
+    "verbatim": "We have Uber Move Display used for headlines and sub headlines"
+  },
+  {
+    "what": "Uber Move Text is used for body copy",
+    "specificity": "exact",
+    "category": "font choice",
+    "applies_to": "body copy",
+    "verbatim": "Uber Move Text used for body copy"
+  },
+  {
+    "what": "Uber Move Display available in Light, Regular, Medium, Bold weights",
+    "specificity": "exact",
+    "category": "font choice",
+    "applies_to": "headlines, subheadlines",
+    "verbatim": "Light, Regular, Medium, Bold"
+  },
+  {
+    "what": "Uber Move Text available in Light, Regular, Medium, Bold weights",
+    "specificity": "exact",
+    "category": "font choice",
+    "applies_to": "body copy",
+    "verbatim": "Light, Regular, Medium, Bold"
+  },
+  {
+    "what": "Medium weight Display paired with Light weight Display for headlines/subheads (Option 1)",
+    "specificity": "exact",
+    "category": "font pairing",
+    "applies_to": "headlines, subheadlines",
+    "verbatim": "Medium weight should be paired with Light weight"
+  },
+  {
+    "what": "Bold weight Display paired with Regular weight Display for headlines/subheads (Option 2)",
+    "specificity": "exact",
+    "category": "font pairing",
+    "applies_to": "headlines, subheadlines",
+    "verbatim": "Bold weight should be paired with Regular weight"
+  },
+  {
+    "what": "Headline uses Uber Move Display Medium",
+    "specificity": "exact",
+    "category": "font choice",
+    "applies_to": "headlines",
+    "verbatim": "Headline: Uber Move Display Medium"
+  },
+  {
+    "what": "Headlines should be 6 words or more",
+    "specificity": "range",
+    "category": "content guidelines",
+    "applies_to": "headlines",
+    "verbatim": "6 words or more"
+  },
+  {
+    "what": "Headline minimum size is 1.5x logo point size",
+    "specificity": "exact",
+    "category": "sizing",
+    "applies_to": "headlines",
+    "verbatim": "1.5x logo point size (minimum)"
+  },
+  {
+    "what": "Headline leading is 1.0",
+    "specificity": "exact",
+    "category": "spacing",
+    "applies_to": "headlines",
+    "verbatim": "1.0 leading"
+  },
+  {
+    "what": "Headline tracking is 0",
+    "specificity": "exact",
+    "category": "spacing",
+    "applies_to": "headlines",
+    "verbatim": "0 tracking"
+  },
+  {
+    "what": "Subhead uses Uber Move Display Light",
+    "specificity": "exact",
+    "category": "font choice",
+    "applies_to": "subheadlines",
+    "verbatim": "Subhead: Uber Move Display Light"
+  },
+  {
+    "what": "Subhead size is half the headline size",
+    "specificity": "exact",
+    "category": "sizing",
+    "applies_to": "subheadlines",
+    "verbatim": "½ headline"
+  },
+  {
+    "what": "Subhead leading is 1.2",
+    "specificity": "exact",
+    "category": "spacing",
+    "applies_to": "subheadlines",
+    "verbatim": "1.2 leading"
+  },
+  {
+    "what": "Subhead tracking is 0",
+    "specificity": "exact",
+    "category": "spacing",
+    "applies_to": "subheadlines",
+    "verbatim": "0 tracking"
+  },
+  {
+    "what": "Logo height equals composition margin width",
+    "specificity": "exact",
+    "category": "layout",
+    "applies_to": "logo",
+    "verbatim": "Logo height = composition margin width"
+  },
+  {
+    "what": "Typography hierarchy must be organized by scale and function",
+    "specificity": "qualitative",
+    "category": "hierarchy",
+    "applies_to": "all text",
+    "verbatim": "It is important to organize typography in a hierarchical system according to relative importance or inclusiveness through scale and function depending on communication."
+  },
+  {
+    "what": "CTA text uses Uber Move Text Bold",
+    "specificity": "exact",
+    "category": "font choice",
+    "applies_to": "calls to action",
+    "verbatim": "Use Uber Move Text Bold for Action"
+  },
+  {
+    "what": "CTA buttons use Uber Move Display Bold",
+    "specificity": "exact",
+    "category": "font choice",
+    "applies_to": "buttons",
+    "verbatim": "Uber Move Display Bold for Buttons"
+  },
+  {
+    "what": "Type pairings must be maintained for consistency",
+    "specificity": "qualitative",
+    "category": "restrictions",
+    "applies_to": "all text",
+    "verbatim": "It is important to maintain these type pairings. This allows for clarity, consistency, and a strong hierarchy for all communications."
+  },
+  {
+    "what": "All partner-led creatives must be pre-approved by Uber brand team",
+    "specificity": "qualitative",
+    "category": "restrictions",
+    "applies_to": "all text",
+    "verbatim": "All partner led creatives must be pre-approved by the Uber brand team."
+  },
+  {
+    "meta": true,
+    "brand_name": "Uber",
+    "document_type": "partner and sponsor brand guidelines",
+    "how_detailed_is_typography_section": "moderate",
+    "estimated_pages_on_typography": 2,
+    "notable_absences": [
+      "No specific font sizes in points/pixels (only relative sizing like 1.5x logo)",
+      "No color specifications for typography",
+      "No paragraph/body text sizing or spacing rules",
+      "No alignment rules",
+      "No casing rules (uppercase/lowercase/title case)",
+      "No line length or characters-per-line guidance",
+      "No accessibility or minimum size requirements for body text",
+      "No responsive/digital sizing guidance",
+      "No type-on-color or contrast rules"
+    ]
+  }
+]

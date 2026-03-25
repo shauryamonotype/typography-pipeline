@@ -1,0 +1,292 @@
+{
+  "typography_data_points": [
+    {
+      "what": "Registration marks must be set in Avenir Regular 4pt at smallest print size",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "trademark/registration marks",
+      "verbatim": "For smallest print size, set registration marks in Avenir Regular 4pt."
+    },
+    {
+      "what": "The word 'Starbucks' in the WPS wordmark must be no smaller than 0.5 inches (13mm) height",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "WPS wordmark logotype",
+      "verbatim": "the word Starbucks in the WPS wordmark should be no smaller than .5\" (13mm) height."
+    },
+    {
+      "what": "The Siren symbol must be no smaller than 0.35 inches (9mm) width",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "Siren symbol in primary WPS logo",
+      "verbatim": "the Siren symbol should be no smaller than .35\" (9mm) width"
+    },
+    {
+      "what": "Minimum web logo size is 50x50 pixels at 72 dpi; TM must be created separately at that size to read clearly",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "WPS logo on web",
+      "verbatim": "Minimum size is 50x50 pixels at 72 dpi (the TM will have to be created separately to read clearly)."
+    },
+    {
+      "what": "WPS wordmark minimum clear space equals 150% of the height of the 'B' letterform",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "WPS wordmark",
+      "verbatim": "Minimum clear space is equal to 150% of the height of the \"B\" letterform."
+    },
+    {
+      "what": "Primary WPS logo minimum clear space is at least 2X, where X equals the distance from the side of the Siren symbol to the widest part of the logo",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "primary WPS logo",
+      "verbatim": "Minimum clear space is at least 2X, where X equals the distance from the side of the Siren symbol to the widest part of the logo."
+    },
+    {
+      "what": "Clear space around logo separates it from headlines, text, imagery, and edges of printed materials; the stated amount is a minimum -- more is preferred",
+      "specificity": "qualitative",
+      "category": "spacing",
+      "applies_to": "all logo placements",
+      "verbatim": "Clear space frames the logo, separating it from other elements such as headlines, text, imagery and the outside edge of printed materials. The clear space indicated is the minimum. Whenever possible, allow more than this amount of clear space."
+    },
+    {
+      "what": "Do not re-create or retype the words in the logo",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "logo text / wordmark",
+      "verbatim": "Do not re-create or retype the words."
+    },
+    {
+      "what": "Do not rearrange the type or change the size of 'We Proudly Serve' in proportion to the Starbucks wordmark",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "WPS wordmark type arrangement",
+      "verbatim": "Do not rearrange the type, or change the size of \"We Proudly Serve\" in proportion to the Starbucks wordmark."
+    },
+    {
+      "what": "Do not stretch, condense, or otherwise alter or manipulate the logo",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "all logo text",
+      "verbatim": "Don't stretch, condense or otherwise alter or manipulate it."
+    },
+    {
+      "what": "Do not use graphic effects or outlines on the logo",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "all logo text",
+      "verbatim": "Do not use graphic effects or outlines on our logo."
+    },
+    {
+      "what": "Do not overlap other graphics, text, or photography with the logo",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "all logo placements",
+      "verbatim": "Do not overlap other graphics or text or photography."
+    },
+    {
+      "what": "Logo must always print at 100% ink density -- do not screen the logo",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "all logo text",
+      "verbatim": "Do not screen the logo. It should always print at 100% ink density."
+    },
+    {
+      "what": "WPS wordmark must always appear vertically reading upward -- do not angle it",
+      "specificity": "exact",
+      "category": "alignment",
+      "applies_to": "WPS wordmark",
+      "verbatim": "Do not angle the WPS wordmark. Always use it vertically reading upward."
+    },
+    {
+      "what": "WPS wordmark always appears vertically reading upward and should have a TM symbol",
+      "specificity": "exact",
+      "category": "alignment",
+      "applies_to": "WPS wordmark",
+      "verbatim": "It always appears vertically reading upward, and should have a TM symbol."
+    },
+    {
+      "what": "Logo text color: Starbucks Green (Pantone 3425 C), black, and white only -- no other colors may be substituted",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "all logo text",
+      "verbatim": "Print the primary WPS logo in its three correct colors: Starbucks Green, black and white. (For Starbucks Green, use Pantone\u00ae 3425 C. Do not use any other green.) ... No other colors may be substituted."
+    },
+    {
+      "what": "Web logo colors: Starbucks Green HTML #00704A (R0 G112 B74), White HTML #FFFFFF, Black #000000; if green cannot be visually matched, use black and white only",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "WPS logo on web",
+      "verbatim": "Correct web logo: Starbucks green (HTML 00704A or R0 G112 B74), White (HTML FFFFFF or R255 G255 B255), Black (000000 or R0 G0 B0). If you are unable to visually match green to HTML 00704A, you must show the WPS logo in black and white."
+    },
+    {
+      "what": "One-color black logo with white type when background is 60-80% grayscale value",
+      "specificity": "range",
+      "category": "color",
+      "applies_to": "one-color reverse logo text",
+      "verbatim": "Use the one-color black Siren symbol with white type when the background color value is between 60% and 80% (after conversion to a grayscale)."
+    },
+    {
+      "what": "Do not reverse the logo out of a color",
+      "specificity": "negative",
+      "category": "color",
+      "applies_to": "all logo text",
+      "verbatim": "Do not reverse logo out of a color."
+    },
+    {
+      "what": "Do not emboss the logo out of a color background",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "all logo text",
+      "verbatim": "Do not emboss the logo out of a color background."
+    },
+    {
+      "what": "Do not change the logo color",
+      "specificity": "negative",
+      "category": "color",
+      "applies_to": "all logo text",
+      "verbatim": "Do not change our logo color."
+    },
+    {
+      "what": "Primary WPS logo should be 1/3 of operator logo size for pieces 8.5x11 inches and under",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "primary WPS logo relative to operator logo",
+      "verbatim": "The primary WPS logo should be 1/3 of the operator logo size for pieces 8.5\"x11\" and under."
+    },
+    {
+      "what": "Primary WPS logo should be 1/4 of operator logo size for pieces larger than 8.5x11 inches",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "primary WPS logo relative to operator logo",
+      "verbatim": "The primary WPS logo should be \u00bc of the operator logo size for pieces larger than 8.5\"x11\"."
+    },
+    {
+      "what": "WPS logo/wordmark must be clearly secondary to the operator's own name and branding",
+      "specificity": "qualitative",
+      "category": "hierarchy",
+      "applies_to": "all WPS logo placements",
+      "verbatim": "the WPS logo or WPS wordmark must be clearly secondary to your name and branding."
+    },
+    {
+      "what": "The visual appearance and balance of branding messages (size, quantity, placement, relative weight) must reinforce the venue name as the primary identification",
+      "specificity": "qualitative",
+      "category": "hierarchy",
+      "applies_to": "all branding materials",
+      "verbatim": "The visual appearance of the venue and the balance of branding messages (size, quantity, placement and relative weight) must reinforce your venue name or logo as the primary means of identification."
+    },
+    {
+      "what": "'Starbucks' never has an apostrophe, even in possessive form",
+      "specificity": "exact",
+      "category": "casing",
+      "applies_to": "all text using the Starbucks name",
+      "verbatim": "\"Starbucks\" never has an apostrophe, even when used in possessive form."
+    },
+    {
+      "what": "Attach proper registration symbol to product names at least once per document when the mark first appears and/or when most prominent",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "product name text",
+      "verbatim": "When using product names, attach the proper registration symbol \u00ae to the name at least one time per document when the mark first appears and/or when it is most prominent."
+    },
+    {
+      "what": "Trademark and registration marks scale independently of the symbol/wordmark when enlarged or reduced dramatically",
+      "specificity": "qualitative",
+      "category": "sizing",
+      "applies_to": "trademark/registration marks",
+      "verbatim": "The trademark and registration marks scale independently of the symbol/wordmark when enlarged or reduced dramatically."
+    },
+    {
+      "what": "Do not place the logo in a shape",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "all logo placements",
+      "verbatim": "Do not place our logo in a shape."
+    },
+    {
+      "what": "Do not pair the primary WPS logo with the WPS wordmark together",
+      "specificity": "negative",
+      "category": "pairing",
+      "applies_to": "WPS logo and WPS wordmark",
+      "verbatim": "Do not pair the primary WPS logo with the WPS wordmark."
+    },
+    {
+      "what": "Logo must only be reproduced from electronic files provided by Starbucks -- do not scan from print",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "all logo reproductions",
+      "verbatim": "The primary WPS logo and WPS wordmark should be reproduced using only an electronic file provided by Starbucks, and they may not be altered in any way. Do not scan any Starbucks logo from this document or any other printed piece."
+    },
+    {
+      "what": "Copyright line must be included: specific format with year, trademark language, and approval code placeholder",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "all printed/web materials",
+      "verbatim": "Include the following copyright language: \"\u00a9 2011 Starbucks and the Starbucks logo are trademarks or registered trademarks of Starbucks Corporation. Approval code: _______\""
+    },
+    {
+      "what": "Refer to yourself as 'an authorized purveyor of Starbucks coffee' when explaining the relationship",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "body copy describing relationship",
+      "verbatim": "please refer to yourself as an authorized purveyor of Starbucks\u00ae coffee."
+    },
+    {
+      "what": "On uncoated stock, match Pantone 3425 C ink to coated hue",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "logo print on uncoated stock",
+      "verbatim": "Print on uncoated stock, matching Pantone\u00ae 3425 C ink to coated hue."
+    },
+    {
+      "what": "If unable to print in color or match Starbucks Green, must print in two-color black and white or black only on white background",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "all logo text fallback",
+      "verbatim": "If you are unable to print in color, or if you are unsure that you can visually match to Starbucks Green, you must print in two-color black and white, or black only on a white background."
+    },
+    {
+      "what": "Apply logo on light-color backgrounds whenever possible; avoid darker values and colors with insufficient contrast (e.g., Starbucks Green background)",
+      "specificity": "qualitative",
+      "category": "color",
+      "applies_to": "logo background",
+      "verbatim": "Apply the logo on light-color backgrounds whenever possible. Avoid darker background values and colors that provide insufficient contrast (e.g., Starbucks Green)."
+    },
+    {
+      "what": "Do not add a ring around the siren",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "Siren symbol",
+      "verbatim": "Do not add a ring around the siren."
+    },
+    {
+      "what": "Any copy using the Starbucks name must be approved by Starbucks",
+      "specificity": "qualitative",
+      "category": "restrictions",
+      "applies_to": "all text using Starbucks name",
+      "verbatim": "Any copy using the Starbucks name must comply with these basic guidelines and must be approved by Starbucks."
+    }
+  ],
+  "meta": {
+    "brand_name": "Starbucks (We Proudly Serve program)",
+    "document_type": "Logo and Identity Usage Guidelines for foodservice operators (Spring 2011)",
+    "how_detailed_is_typography_section": "minimal",
+    "estimated_pages_on_typography": 0,
+    "notable_absences": [
+      "No dedicated typography section exists in this document",
+      "No specification of body copy typeface or font family",
+      "No headline font specified",
+      "No font size scale or typographic hierarchy for marketing materials",
+      "No line-height or leading specifications",
+      "No letter-spacing or tracking values",
+      "No paragraph spacing rules",
+      "No font weight guidance beyond Avenir Regular for registration marks",
+      "No text alignment rules for body copy or headlines",
+      "No type pairing guidance (primary + secondary fonts)",
+      "No guidance on italics, bold, or other font style usage",
+      "No web font or digital typography specifications beyond logo pixel size",
+      "Only one typeface mentioned by name (Avenir Regular) and only for 4pt registration marks",
+      "Document is almost entirely focused on logo usage, color, and placement rather than typography for general marketing collateral"
+    ]
+  }
+}

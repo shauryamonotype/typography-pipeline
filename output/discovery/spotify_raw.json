@@ -1,0 +1,188 @@
+{
+  "typography_data_points": [
+    {
+      "what": "Corporate typeface is Helvetica Neue LT PRO",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "Our corporate typeface is Helvetica Neue LT PRO—a clean and versatile sans serif that beautifully complements our visual aesthetic."
+    },
+    {
+      "what": "Helvetica Neue LT PRO is a sans serif typeface",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "a clean and versatile sans serif that beautifully complements our visual aesthetic"
+    },
+    {
+      "what": "Multiple weights are available for download",
+      "specificity": "qualitative",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "It offers a variety of weights (which you can download here), and is compatible across all platforms."
+    },
+    {
+      "what": "Helvetica Neue LT PRO must be used for all headers, body copy, and other type styles across all written communications and brand materials",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "Helvetica Neue LT PRO should be used for all headers, body copy, and other type styles across all of GlobalLogic's written communications and brand materials."
+    },
+    {
+      "what": "Helvetica Neue LT PRO 45 Light is the designated weight for primary headlines and titles",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "headlines",
+      "verbatim": "Helvetica Neue LT PRO 45 Light should be used for primary headlines and titles."
+    },
+    {
+      "what": "Headlines must have at least 10pt size difference from body copy when using the Light weight",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "headlines",
+      "verbatim": "Due to its light weight, it is best to establish a size difference that is distinct (at least 10pt) between headlines and body copy."
+    },
+    {
+      "what": "Helvetica Neue LT PRO 75 Bold should be used for headlines when less than 10pt size difference from body or when more emphasis is desired",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "headlines",
+      "verbatim": "In cases that require less than a 10pt size difference, or where more emphasis is desired for a headline, Helvetica Neue LT PRO 75 Bold should be used."
+    },
+    {
+      "what": "All headlines must appear in sentence case",
+      "specificity": "exact",
+      "category": "casing",
+      "applies_to": "headlines",
+      "verbatim": "All headlines should appear in sentence case."
+    },
+    {
+      "what": "Helvetica Neue LT PRO 55 Roman is the designated weight for body copy and description text",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "body copy",
+      "verbatim": "Helvetica Neue LT PRO 55 Roman should be used for body copy and description text."
+    },
+    {
+      "what": "Typographic hierarchy is explicitly called out as crucial for clear and effective communication",
+      "specificity": "qualitative",
+      "category": "hierarchy",
+      "applies_to": "all text",
+      "verbatim": "Typographic hierarchy is a crucial aspect of clear and effective communication. The proper styling of type allows readers to easily understand where to focus, what content is most important, and how to interpret the intended message being conveyed."
+    },
+    {
+      "what": "The typeface is compatible across all platforms",
+      "specificity": "qualitative",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "is compatible across all platforms"
+    },
+    {
+      "what": "Three specific weights are named: 45 Light (headlines), 55 Roman (body), 75 Bold (emphasis headlines)",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "Helvetica Neue LT PRO 45 Light ... Helvetica Neue LT PRO 55 Roman ... Helvetica Neue LT PRO 75 Bold"
+    },
+    {
+      "what": "Endorsement line 'A Hitachi Group Company' minimum print size is 1.5 inches or 38mm wide",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "logo endorsement text",
+      "verbatim": "the minimum size for the endorsement line \"A Hitachi Group Company\" cannot be any smaller than 1.5\" or 38mm wide."
+    },
+    {
+      "what": "Wordmark minimum size is 100px or 1.5 inches wide",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "logo wordmark",
+      "verbatim": "The wordmark should never appear smaller than 100px (or 1.5\") wide."
+    },
+    {
+      "what": "Registered symbol should be removed when wordmark is smaller than 150px or 2 inches wide",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "logo wordmark",
+      "verbatim": "In situations where the registered symbol (®) appears too small to be legible (smaller than 150px or 2\" wide), it should be removed."
+    },
+    {
+      "what": "Wordmark must only be displayed in Black or White",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "logo wordmark",
+      "verbatim": "The wordmark must only be displayed in Black or White, and should always be paired with a background color or image that offers sufficient contrast to maximize visibility."
+    },
+    {
+      "what": "Do not use unspecified colors on the logo/wordmark",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "logo wordmark",
+      "verbatim": "Do not use unspecified colors"
+    },
+    {
+      "what": "Do not stretch, skew, rotate, or add effects to the wordmark",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "logo wordmark",
+      "verbatim": "Do not stretch or skew ... Do not rotate ... Do not add effects (dropshadow, bevel, etc.)"
+    },
+    {
+      "what": "Do not outline elements of the wordmark",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "logo wordmark",
+      "verbatim": "Do not outline elements"
+    },
+    {
+      "what": "Do not resize or modify individual elements of the wordmark",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "logo wordmark",
+      "verbatim": "Do not resize or modify elements"
+    },
+    {
+      "what": "Do not place wordmark over backgrounds lacking contrast",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "logo wordmark",
+      "verbatim": "Do not place over backgrounds lacking contrast"
+    },
+    {
+      "what": "Content overlaid on imagery must have darkened background area using Black gradient for legibility",
+      "specificity": "qualitative",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "areas of an image where content will be placed should be darkened (using a Black gradient) to provide sufficient contrast and ensure legibility."
+    },
+    {
+      "what": "Website design must be clean and streamlined following brand guidelines",
+      "specificity": "qualitative",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "Its design must be clean and streamlined, following best practices outlined within these Brand Guidelines, and also offer a user-friendly experience."
+    }
+  ],
+  "meta": {
+    "brand_name": "GlobalLogic (a Hitachi Group Company)",
+    "document_type": "Brand & Identity Guidelines",
+    "filename_says": "spotify_text.json (MISMATCH: actual content is GlobalLogic brand guidelines, NOT Spotify)",
+    "how_detailed_is_typography_section": "moderate",
+    "estimated_pages_on_typography": 3,
+    "notable_absences": [
+      "No specific font sizes (pt/px) given for headlines or body copy — only a minimum 10pt difference rule",
+      "No line-height or leading specifications",
+      "No letter-spacing or tracking values",
+      "No paragraph spacing rules",
+      "No text alignment rules (left, center, justified, etc.)",
+      "No font pairing guidance — single typeface family mandated for everything",
+      "No web-safe or fallback font stack specified",
+      "No guidance on italic usage or when to use other weights beyond the three named",
+      "No color specifications for body text vs. headline text (only wordmark color rules given)",
+      "No responsive or mobile-specific typography rules",
+      "No accessibility-related font size minimums for body text",
+      "No guidance on underlining, strikethrough, or other text decoration",
+      "No maximum line length or characters-per-line recommendation",
+      "No caption, footnote, or small-print typography specifications"
+    ]
+  }
+}

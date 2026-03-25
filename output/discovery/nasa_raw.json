@@ -1,0 +1,215 @@
+[
+  {
+    "what": "Headline typeface is Helvetica",
+    "specificity": "exact",
+    "category": "font choice",
+    "applies_to": "headlines, subheads, call-outs",
+    "verbatim": "Typeface for headlines, subheads and call-outs should be Helvetica."
+  },
+  {
+    "what": "Body text typeface is Helvetica or Garamond",
+    "specificity": "exact",
+    "category": "font choice",
+    "applies_to": "body text",
+    "verbatim": "Typeface for body text should be Helvetica or Garamond."
+  },
+  {
+    "what": "Arial is the fallback when Helvetica is unavailable",
+    "specificity": "exact",
+    "category": "font choice",
+    "applies_to": "all text",
+    "verbatim": "If Helvetica is unavailable, Arial may be used as a replacement."
+  },
+  {
+    "what": "Helvetica family includes Light, Roman, Medium, Bold in regular, italic, condensed, and extended variants",
+    "specificity": "exact",
+    "category": "font choice",
+    "applies_to": "all text",
+    "verbatim": "Helvetica Light, Helvetica Roman, Helvetica Medium, Helvetica Bold [plus italic, condensed, extended variants]"
+  },
+  {
+    "what": "Garamond family includes Light, Book, Bold, Ultra in regular, italic, and condensed variants",
+    "specificity": "exact",
+    "category": "font choice",
+    "applies_to": "body text",
+    "verbatim": "Garamond Light, Garamond Book, Garamond Bold, Garamond Ultra [plus italic, condensed variants]"
+  },
+  {
+    "what": "Agency name must use Helvetica Medium in titlecase",
+    "specificity": "exact",
+    "category": "font choice",
+    "applies_to": "agency identifier",
+    "verbatim": "use Helvetica Medium in titlecase"
+  },
+  {
+    "what": "Agency name font must be no smaller than 7 points",
+    "specificity": "exact",
+    "category": "sizing",
+    "applies_to": "agency identifier",
+    "verbatim": "the font must be no smaller than 7 points"
+  },
+  {
+    "what": "Italics and extended type are not allowed for agency name",
+    "specificity": "negative",
+    "category": "restrictions",
+    "applies_to": "agency identifier",
+    "verbatim": "italics and extended type are not allowed"
+  },
+  {
+    "what": "When agency name breaks to two lines, line space must be 2 points greater than point size",
+    "specificity": "exact",
+    "category": "spacing",
+    "applies_to": "agency identifier",
+    "verbatim": "the line space must be 2 points greater than the point size of the agency name"
+  },
+  {
+    "what": "Portal address must be Helvetica Bold",
+    "specificity": "exact",
+    "category": "font choice",
+    "applies_to": "portal address (www.nasa.gov)",
+    "verbatim": "The portal address must be Helvetica Bold"
+  },
+  {
+    "what": "Portal address must be same point size as agency identifier",
+    "specificity": "exact",
+    "category": "sizing",
+    "applies_to": "portal address",
+    "verbatim": "the same point size as the agency identifier"
+  },
+  {
+    "what": "Portal address must be in lowercase",
+    "specificity": "exact",
+    "category": "casing",
+    "applies_to": "portal address",
+    "verbatim": "The text must be in lowercase."
+  },
+  {
+    "what": "No shadowing or italics on portal address",
+    "specificity": "negative",
+    "category": "restrictions",
+    "applies_to": "portal address",
+    "verbatim": "No shadowing or italics may be used."
+  },
+  {
+    "what": "Vertical headlines must read upward (bottom to top)",
+    "specificity": "exact",
+    "category": "alignment",
+    "applies_to": "headlines",
+    "verbatim": "the text must read upward"
+  },
+  {
+    "what": "Vertical headlines use lowercase letters (except acronyms in uppercase)",
+    "specificity": "exact",
+    "category": "casing",
+    "applies_to": "headlines (vertical)",
+    "verbatim": "Use lowercase letters for the text. The only exception is for acronyms, which must be all uppercase."
+  },
+  {
+    "what": "Vertical headline limited to single line only",
+    "specificity": "exact",
+    "category": "restrictions",
+    "applies_to": "headlines (vertical)",
+    "verbatim": "A vertical headline may not be more than one line of text"
+  },
+  {
+    "what": "Vertical type must appear in Helvetica (or Arial fallback)",
+    "specificity": "exact",
+    "category": "font choice",
+    "applies_to": "headlines (vertical)",
+    "verbatim": "Vertical type must appear in Helvetica, or Arial if Helvetica is unavailable."
+  },
+  {
+    "what": "Vertical type must be placed on the right with lowercase ligatures centered under insignia",
+    "specificity": "exact",
+    "category": "alignment",
+    "applies_to": "headlines (vertical)",
+    "verbatim": "Vertical text must be placed on the right so that the type's lowercase ligatures are centered under the insignia."
+  },
+  {
+    "what": "Horizontal headlines may not use the lowercase style of vertical headlines",
+    "specificity": "negative",
+    "category": "restrictions",
+    "applies_to": "headlines (horizontal)",
+    "verbatim": "Horizonal headlines may not use the lowercase style of vertical headlines."
+  },
+  {
+    "what": "Three-dimensional typeface treatments are not acceptable",
+    "specificity": "negative",
+    "category": "restrictions",
+    "applies_to": "all text",
+    "verbatim": "Three-dimensional typeface treatments are not acceptable."
+  },
+  {
+    "what": "Shadowing may only be used for legibility, not to add dimension",
+    "specificity": "negative",
+    "category": "restrictions",
+    "applies_to": "all text",
+    "verbatim": "Shadowing may only be used for purposes of legibility and not to add dimension."
+  },
+  {
+    "what": "Educational material for middle-school or younger may use audience-specific fonts: Comic Sans, Smile, Typewriter, Kidprint",
+    "specificity": "exact",
+    "category": "font choice",
+    "applies_to": "educational material (young audience)",
+    "verbatim": "When creating educational material for middle-school or younger students, audience-specific fonts may be used for both the headlines and the body text."
+  },
+  {
+    "what": "Vehicle signage: Government disclaimer in Helvetica Light, 75pt, 75pt line space, flush left",
+    "specificity": "exact",
+    "category": "sizing",
+    "applies_to": "vehicle signage - government disclaimer",
+    "verbatim": "Helvetica Light, Point Size 75 pt, Line Space 75 pt, All Type Flush Left"
+  },
+  {
+    "what": "Vehicle signage: Agency identifier in Helvetica Roman, 105pt, 100pt line space",
+    "specificity": "exact",
+    "category": "sizing",
+    "applies_to": "vehicle signage - agency identifier",
+    "verbatim": "Helvetica Roman, Point Size 105 pt, Line Space 100 pt"
+  },
+  {
+    "what": "Vehicle signage: Center name in Helvetica Bold, 105pt, 100pt line space",
+    "specificity": "exact",
+    "category": "sizing",
+    "applies_to": "vehicle signage - center name",
+    "verbatim": "Helvetica Bold, Point Size 105 pt, Line Space 100 pt"
+  },
+  {
+    "what": "Vehicle signage: 60pt spacing between each section",
+    "specificity": "exact",
+    "category": "spacing",
+    "applies_to": "vehicle signage",
+    "verbatim": "Space following each section is 60 pt"
+  },
+  {
+    "what": "Never change the typeface in the insignia",
+    "specificity": "negative",
+    "category": "restrictions",
+    "applies_to": "insignia",
+    "verbatim": "Never change the typeface in the insignia."
+  },
+  {
+    "what": "Vertical type may not violate the insignia's protected space",
+    "specificity": "negative",
+    "category": "layout",
+    "applies_to": "headlines (vertical)",
+    "verbatim": "Vertical type may not violate the insignia's protected space."
+  },
+  {
+    "meta": true,
+    "brand_name": "NASA",
+    "document_type": "full brand identity system / style guide",
+    "how_detailed_is_typography_section": "comprehensive",
+    "estimated_pages_on_typography": 6,
+    "notable_absences": [
+      "No general body text font size specification (only specific to signage and identifier)",
+      "No line height/leading rules for body text",
+      "No letter-spacing/tracking guidance for general text",
+      "No characters-per-line or line length guidance",
+      "No responsive/digital typography specifications",
+      "No type color specifications (beyond insignia colors)",
+      "No hierarchy scale system (no defined type scale)",
+      "No paragraph spacing rules"
+    ]
+  }
+]

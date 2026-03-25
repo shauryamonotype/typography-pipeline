@@ -1,0 +1,258 @@
+{
+  "typography_data_points": [
+    {
+      "what": "Audi Sport logo typeface is Audi Type Extended Bold",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "logo / Audi Sport wordmark",
+      "verbatim": "The Audi Sport logo is set in Audi Type Extended Bold"
+    },
+    {
+      "what": "The 'customer racing' lettering beneath the logo uses Audi Type Extended Normal",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "logo / 'customer racing' sub-lettering",
+      "verbatim": "the lettering \u201ecustomer racing\u201c is set in Audi Type Extended Normal"
+    },
+    {
+      "what": "The type size of 'customer racing' is 75% of the 'Audi Sport' type size",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "logo / 'customer racing' sub-lettering relative to 'Audi Sport'",
+      "verbatim": "The type size of \"customer racing\" is 75% and the line spacing is 95% of the type size of \"Audi Sport\"."
+    },
+    {
+      "what": "Line spacing between 'Audi Sport' and 'customer racing' is 95% of the 'Audi Sport' type size",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "logo / line spacing within the combined wordmark",
+      "verbatim": "the line spacing is 95% of the type size of \"Audi Sport\"."
+    },
+    {
+      "what": "The Audi Sport customer racing symbol must be positioned at least one rhombus height above or below the headline",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "logo-to-headline spatial relationship",
+      "verbatim": "The Audi Sport customer racing symbol is positioned at least the height of one rhombus above or below the headline."
+    },
+    {
+      "what": "Symbol is aligned vertically with text or rings, preferably flush left",
+      "specificity": "qualitative",
+      "category": "alignment",
+      "applies_to": "logo placement relative to headlines and rings",
+      "verbatim": "The Audi Sport customer racing symbol is aligned vertically with the text or rings, preferably flush left."
+    },
+    {
+      "what": "Typographical baseline of the Audi Sport text aligns with inside edge of the rings",
+      "specificity": "exact",
+      "category": "alignment",
+      "applies_to": "logo text baseline relative to Audi rings",
+      "verbatim": "The typographical baseline of the Audi Sport customer racing symbol is aligned with the inside edge of the rings."
+    },
+    {
+      "what": "Headline colour must match Audi rings colour (both black or both white depending on background)",
+      "specificity": "qualitative",
+      "category": "color",
+      "applies_to": "headlines",
+      "verbatim": "The color scheme of the Audi rings corresponds to the color of the message (headline)."
+    },
+    {
+      "what": "Cap height of headline should be 70% of the outer ring height for harmonious proportion",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "headlines in layouts with Audi rings",
+      "verbatim": "the cap height is 70% of the outer ring height"
+    },
+    {
+      "what": "The rhombus height should be 70% of the cap height for harmonious proportion",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "logo rhombus relative to headline cap height",
+      "verbatim": "the height of the rhombus is 70% of the cap height."
+    },
+    {
+      "what": "Headline aligned vertically with rings should align to inside edge of rings; rhombus moves out to outside edge as visual correction",
+      "specificity": "qualitative",
+      "category": "alignment",
+      "applies_to": "headlines aligned with Audi rings",
+      "verbatim": "If the headline is aligned vertically with the rings, it should be aligned with the inside edge of the rings. For visual correction, the rhombus is moved out as far as the outside edge of the rings."
+    },
+    {
+      "what": "The Audi Sport customer racing symbol must never dominate the Audi rings or be the centre of attention",
+      "specificity": "negative",
+      "category": "hierarchy",
+      "applies_to": "logo sizing relative to Audi rings",
+      "verbatim": "However it never dominates the Audi rings, and it is never the centre of attention."
+    },
+    {
+      "what": "White typography on dark backgrounds, black typography on light backgrounds",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "White typography is used on dark backgrounds and black typography on light backgrounds."
+    },
+    {
+      "what": "On progressive red background, the symbol uses white lettering and white rhombus outline",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "logo text on progressive red background",
+      "verbatim": "On the progressive red background, the Audi Sport customer racing symbol is set with white lettering and white outline of the rhombus."
+    },
+    {
+      "what": "Headlines and sub-headlines use Audi Type Extended Normal to Bold weight range",
+      "specificity": "range",
+      "category": "font choice",
+      "applies_to": "headlines and sub-headlines",
+      "verbatim": "Headlines and sub-headlines in Extended Normal to Bold"
+    },
+    {
+      "what": "Copy text (body copy) uses Audi Type Wide or Audi Type Normal",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "body copy",
+      "verbatim": "Copy text in Audi Type Wide or Audi Type Normal"
+    },
+    {
+      "what": "Font color for body text follows same rule: white on dark backgrounds, black on light backgrounds",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "all text including body copy",
+      "verbatim": "The font color is set to white for dark backgrounds and black for light backgrounds."
+    },
+    {
+      "what": "Brand colours (white, black, progressive red) must be used exclusively as solid tones -- no tinting, lightening, or transparency",
+      "specificity": "negative",
+      "category": "color",
+      "applies_to": "all text and brand elements",
+      "verbatim": "The brand colours enjoy equal status and are used exclusively as solid tones. They may not be tinted, lightened or presented transparently."
+    },
+    {
+      "what": "Progressive Red colour specification: RGB 245/5/55, HEX #f50537, CMYK 0/100/90/00, Pantone 032C",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "Audi Sport customer racing symbol and red background applications",
+      "verbatim": "Progressives Rot RGB: 245/5/55 HEX: #f50537 CMYK: 0/100/90/00 Pantone 032C"
+    },
+    {
+      "what": "Black colour specification: RGB 0/0/0, HEX #000000, CMYK 40/0/0/100, Pantone Black",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "black typography and elements",
+      "verbatim": "Schwarz RGB: 0/0/0 HEX: #000000 CMYK: 40/0/0/100 Pantone Black"
+    },
+    {
+      "what": "White colour specification: RGB 255/255/255, HEX #ffffff, CMYK 0/0/0/0",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "white typography and elements",
+      "verbatim": "Wei\u00df RGB: 255/255/255 HEX: #ffffff CMYK: 0/0/0/0"
+    },
+    {
+      "what": "Functional grey tones from white to black can extend the colour range for functional applications",
+      "specificity": "range",
+      "category": "color",
+      "applies_to": "functional/secondary text and UI elements",
+      "verbatim": "For functional applications, grey tones ranging from white to black can be used to extend the colour range."
+    },
+    {
+      "what": "Ten defined functional grey tones with exact hex values: #1a1a1a, #333333, #4c4c4c, #666666, #808080, #999999, #b3b3b3, #d9d9d9, #e5e5e5, #f2f2f2",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "functional/secondary text and UI elements",
+      "verbatim": "RGB: 26/26/26 HEX: #1a1a1a ... RGB: 242/242/242 HEX: #f2f2f2"
+    },
+    {
+      "what": "Typography is adapted to the background in each case",
+      "specificity": "qualitative",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "In each case the typography is adapted to the background."
+    },
+    {
+      "what": "Sponsors' logos must be set exclusively in black or white",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "sponsor logos (typographic component)",
+      "verbatim": "Sponsors\u2019 logos are set exclusively in black or white"
+    },
+    {
+      "what": "Audi rings appear exclusively in black or white and must stand out clearly from the background",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "Audi rings (typographic/brand element)",
+      "verbatim": "The Audi rings appear exclusively in black or white and stand out clearly from the background."
+    },
+    {
+      "what": "When logo and rings are horizontal, logo must be to the left of the rings (never right)",
+      "specificity": "negative",
+      "category": "alignment",
+      "applies_to": "logo placement in horizontal layouts",
+      "verbatim": "The Audi rings are not to the right of the Audi Sport customer racing symbol."
+    },
+    {
+      "what": "Minimum spacing between rings and logo is one ring width",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "logo-to-rings horizontal spacing",
+      "verbatim": "A minimum distance of one ring must be observed."
+    },
+    {
+      "what": "Negative example: spacing between rings and logo too small is explicitly called out as incorrect",
+      "specificity": "negative",
+      "category": "spacing",
+      "applies_to": "logo-to-rings spacing",
+      "verbatim": "The spacing between the Audi Rings and the logo ist too small."
+    },
+    {
+      "what": "Negative example: symbol must not be too dominant relative to headline and rings",
+      "specificity": "negative",
+      "category": "hierarchy",
+      "applies_to": "logo sizing in layouts with headlines",
+      "verbatim": "The Audi Sport customer racing symbol is too dominant relative to the headline and Audi rings."
+    },
+    {
+      "what": "Protected/clear space area around the symbol equals the height of the Audi rhombus",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "logo clear space / exclusion zone",
+      "verbatim": "The protected area for the Audi Sport customer racing symbol is equivalent to the height of the Audi rhombus."
+    },
+    {
+      "what": "Vehicle lettering: typographical baseline of Audi Sport aligns with inside edge of rings",
+      "specificity": "exact",
+      "category": "alignment",
+      "applies_to": "vehicle lettering",
+      "verbatim": "The typographical baseline of the Audi Sport is aligned with the inside edge of the rings"
+    },
+    {
+      "what": "Audi Type family is the mandated typeface system (Extended Bold, Extended Normal, Wide, Normal variants referenced)",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "Audi Type Extended Bold ... Audi Type Extended Normal ... Audi Type Wide or Audi Type Normal"
+    }
+  ],
+  "meta": {
+    "brand_name": "Audi Sport customer racing",
+    "document_type": "CI/CD Guideline (Corporate Identity / Corporate Design) -- motorsport sub-brand",
+    "how_detailed_is_typography_section": "moderate",
+    "estimated_pages_on_typography": 3,
+    "notable_absences": [
+      "No explicit font size specifications in pt/px/rem for headlines or body copy",
+      "No line-height / leading values for body copy or headlines (only the 95% rule for the logo lockup)",
+      "No letter-spacing / tracking values",
+      "No paragraph spacing guidelines",
+      "No text alignment rules for body copy (only flush-left preference for logo)",
+      "No casing rules (uppercase, sentence case, etc.)",
+      "No hierarchy beyond headlines/sub-headlines/copy (e.g., no caption, footnote, or label styles)",
+      "No responsive or digital-specific sizing breakpoints",
+      "No font fallback or web-safe alternative specified",
+      "No OpenType feature guidance (ligatures, old-style numerals, etc.)",
+      "No maximum line length or characters-per-line guidance",
+      "No pairing rules beyond the implicit Extended for display and Wide/Normal for body",
+      "No weight ladder or scale system defined",
+      "No accessibility or minimum size constraints",
+      "Document is scoped to the 'customer racing' motorsport sub-brand, not the full Audi brand typography system"
+    ]
+  }
+}

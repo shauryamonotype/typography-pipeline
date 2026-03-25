@@ -1,0 +1,570 @@
+{
+  "data_points": [
+    {
+      "what": "Segoe is the designated type family for all Microsoft communications",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "We use Segoe, a completely custom type family created for Microsoft that has become a longstanding core element of our visual identity."
+    },
+    {
+      "what": "Segoe Pro is the brand font for print and graphic executions",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all print text",
+      "verbatim": "Segoe Pro is the brand font used for print and graphic executions."
+    },
+    {
+      "what": "Segoe UI is the font for on-screen and digital executions",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all on-screen text",
+      "verbatim": "Segoe UI is the Windows OS font, and the font that is used for on-screen and digital executions."
+    },
+    {
+      "what": "Available weights for Segoe Pro: Light, Regular, Semibold, Bold",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all print text",
+      "verbatim": "Segoe Pro Light / Segoe Pro Regular / Segoe Pro Semibold / Segoe Pro Bold"
+    },
+    {
+      "what": "Available weights for Segoe UI: Light, Regular, Semibold, Bold",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all on-screen text",
+      "verbatim": "Segoe UI Light / Segoe UI Regular / Segoe UI Semibold / Segoe UI Bold"
+    },
+    {
+      "what": "Limit type to no more than three sizes per layout",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "all text",
+      "verbatim": "Limit type to no more than three sizes."
+    },
+    {
+      "what": "Use Light weight for large headlines",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "headlines",
+      "verbatim": "Use Light for large headlines."
+    },
+    {
+      "what": "Use Regular or Semibold for small sizes or text over backgrounds",
+      "specificity": "qualitative",
+      "category": "hierarchy",
+      "applies_to": "body copy",
+      "verbatim": "Use Regular or Semibold for increased legibility at small sizes or over backgrounds."
+    },
+    {
+      "what": "Use Semibold or Bold for subheads, never for headlines",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "subheads",
+      "verbatim": "Use Semibold or Bold for subheads, but not for headlines."
+    },
+    {
+      "what": "Segoe Black or Condensed weights should be used sparingly",
+      "specificity": "qualitative",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "Segoe Black or Condensed weights should be used sparingly."
+    },
+    {
+      "what": "Sentence case is the standard for all communications",
+      "specificity": "exact",
+      "category": "casing",
+      "applies_to": "all text",
+      "verbatim": "Sentence case is our standard for all communications."
+    },
+    {
+      "what": "All-uppercase may be used sparingly for titles, short headings, or subheadings, never for full paragraphs",
+      "specificity": "exact",
+      "category": "casing",
+      "applies_to": "titles, short headings, subheadings",
+      "verbatim": "Use all-uppercase sparingly—for titles, short headings, or subheadings, and never for full paragraphs."
+    },
+    {
+      "what": "Do not use all-lowercase type",
+      "specificity": "negative",
+      "category": "casing",
+      "applies_to": "all text",
+      "verbatim": "Do not use all-lowercase type."
+    },
+    {
+      "what": "Body text (<8-14pt): leading 120% minimum, tracking 0",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "body copy",
+      "verbatim": "Body text (<8~14pt) Leading 120% (minimum) Tracking 0"
+    },
+    {
+      "what": "Subhead text (14-36pt): leading 110% minimum, tracking -15",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "subheads",
+      "verbatim": "Subhead text (14~36pt) Leading 110% (minimum) Tracking -15"
+    },
+    {
+      "what": "Headline text (36-72pt+): leading 120% maximum, tracking -15",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "headlines",
+      "verbatim": "Headline text (36~72pt+) Leading 120% (maximum) Tracking -15"
+    },
+    {
+      "what": "Default letter spacing and word spacing for Segoe is 0; letters must never touch one another",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "all text",
+      "verbatim": "Segoe is designed so that letter spacing and word spacing are set by default to 0. In some cases, spacing may need to be adjusted. Make sure that letters never touch one another."
+    },
+    {
+      "what": "Type must always be set flush left, ragged right",
+      "specificity": "exact",
+      "category": "alignment",
+      "applies_to": "all text",
+      "verbatim": "Type should always be set flush left, ragged right."
+    },
+    {
+      "what": "Segoe should never be justified or centered",
+      "specificity": "negative",
+      "category": "alignment",
+      "applies_to": "all text",
+      "verbatim": "Segoe should never be justified or centered."
+    },
+    {
+      "what": "Avoid widows, orphans, and lines that end with hyphens",
+      "specificity": "qualitative",
+      "category": "spacing",
+      "applies_to": "all text",
+      "verbatim": "Avoid widows, orphans, and lines that end with hyphens"
+    },
+    {
+      "what": "For non-English (RTL) communications, right-alignment replaces left-alignment",
+      "specificity": "exact",
+      "category": "alignment",
+      "applies_to": "non-English layouts",
+      "verbatim": "When designing for non-English communications, it may be necessary to mirror the layout guidance, with right-alignment replacing left-alignment."
+    },
+    {
+      "what": "Keep type aligned with the grid",
+      "specificity": "qualitative",
+      "category": "alignment",
+      "applies_to": "all text",
+      "verbatim": "Clear, organized messages are easier for our audiences to read and respond to. Align all type, regardless of messaging category or whether it appears inside a color block, to the same grid."
+    },
+    {
+      "what": "Headline should be same height as logo, set in Segoe Light",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "headlines",
+      "verbatim": "Headline is same height as logo, set in Segoe Light."
+    },
+    {
+      "what": "Subhead is one grid unit tall and set in Segoe Semibold",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "subheads",
+      "verbatim": "Subhead is one grid unit tall and set in Segoe Semibold."
+    },
+    {
+      "what": "Body copy is one grid unit tall or less, set in Segoe Regular",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "body copy",
+      "verbatim": "Body copy is one grid unit tall or less, set in Segoe Regular."
+    },
+    {
+      "what": "Body copy should be 75% of the subhead height or less",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "body copy",
+      "verbatim": "Body copy is 75% of the subhead height, or less, and set in Segoe Regular."
+    },
+    {
+      "what": "Body copy is not more than 75% as tall as the subhead",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "body copy",
+      "verbatim": "Body copy is not more than 75% as tall as the subhead."
+    },
+    {
+      "what": "Do not add drop shadows to type",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "Don't add drop shadows to type."
+    },
+    {
+      "what": "Avoid widows shorter than 7 characters",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "Avoid widows (words by themselves on a line) shorter than 7 characters."
+    },
+    {
+      "what": "Do not kern text too tightly or loosely",
+      "specificity": "qualitative",
+      "category": "spacing",
+      "applies_to": "all text",
+      "verbatim": "Don't kern text too tightly or loosely."
+    },
+    {
+      "what": "Avoid right-aligned type",
+      "specificity": "negative",
+      "category": "alignment",
+      "applies_to": "all text",
+      "verbatim": "Avoid right-aligned type."
+    },
+    {
+      "what": "Avoid hyphenation in general, and especially in headlines",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "all text, especially headlines",
+      "verbatim": "Avoid hyphenation in general, and especially in headlines."
+    },
+    {
+      "what": "Avoid loose line spacing measures",
+      "specificity": "qualitative",
+      "category": "spacing",
+      "applies_to": "all text",
+      "verbatim": "Avoid loose line spacing measures."
+    },
+    {
+      "what": "Do not use more than 1 or 2 type styles in close proximity; follow the rule of 3 type sizes per page",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "all text",
+      "verbatim": "Don't use more than 1 or 2 type styles in close proximity, and try to follow the rule of 3 type sizes per page layout."
+    },
+    {
+      "what": "Do not stretch type horizontally or vertically",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "Don't stretch type horizontally or vertically."
+    },
+    {
+      "what": "Do not leave orphans in text (lone word at top of page or column)",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "Don't leave orphans in your text. (An orphan is a lone word at the top of a page or column—the last word in a sentence carried over from the prior text block.)"
+    },
+    {
+      "what": "Do not use more than one headline per layout; always maintain clear hierarchy",
+      "specificity": "negative",
+      "category": "hierarchy",
+      "applies_to": "headlines",
+      "verbatim": "Don't use more than one headline per layout. Always maintain a clear hierarchy when there is more than one level of information."
+    },
+    {
+      "what": "Do not place body copy in more than one tile; body copy within a single tile may be arranged into multiple columns",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "body copy",
+      "verbatim": "Don't place body copy in more than one tile. Body copy within a single tile may be arragned into multiple columns."
+    },
+    {
+      "what": "Headline text should be no larger than 75% of the tile width",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "headlines",
+      "verbatim": "Don't set type too large within a tile. Generally, headline text no larger than 75% of the tile width will provide the best results."
+    },
+    {
+      "what": "Type reversed to white or black type over colored background must exceed 4.5:1 contrast ratio for accessibility",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "Type reversed to white, or black type over a colored background, should exceed the minimum 4.5:1 contrast ratio for accessibility."
+    },
+    {
+      "what": "Avoid relying on color alone to convey information; always provide text or other graphical cues",
+      "specificity": "qualitative",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "Avoid relying on color alone to convey information. Always provide text or other graphical cues to guide customers to our message."
+    },
+    {
+      "what": "Colored type can be used against a white background as long as the color is represented elsewhere in the composition",
+      "specificity": "qualitative",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "Colored type can be used against a white background as long as the color is represented somewhere else in the composition."
+    },
+    {
+      "what": "Black or gray type can be used on white or light colored backgrounds",
+      "specificity": "qualitative",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "Black or gray type can be used on white or light colored backgrounds."
+    },
+    {
+      "what": "Do not use more than two colors in a single text grouping",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "Don't use more than two colors in a single text grouping."
+    },
+    {
+      "what": "Avoid low-contrast color combinations for type",
+      "specificity": "negative",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "Avoid low-contrast color combinations."
+    },
+    {
+      "what": "White, gray, and black are supporting colors used for copy",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "body copy",
+      "verbatim": "White, gray, and black are additional supporting colors, used for copy."
+    },
+    {
+      "what": "Type is described as modern, easy to read, and humanist",
+      "specificity": "qualitative",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "Modern, easy to read, and humanist, the Segoe type family is closely aligned with the Microsoft brand personality."
+    },
+    {
+      "what": "Three messaging hierarchy levels: Headlines, Subheads, Copy",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "all text",
+      "verbatim": "There are three primary categories of messaging that we use in the layouts: 1. Headlines 2. Subheads 3. Copy"
+    },
+    {
+      "what": "When cornerstone tile equals height of a second color field, subhead should match the type size of the logo/group name",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "subheads",
+      "verbatim": "When the cornerstone tile is the same height as a second color field, the subhead should be the same type size as the logo or group name."
+    },
+    {
+      "what": "When two or more messaging categories are used, there must be a clear type size hierarchy",
+      "specificity": "qualitative",
+      "category": "hierarchy",
+      "applies_to": "all text",
+      "verbatim": "When two or more categories of messaging are used, there should be a clear type size hierarchy."
+    },
+    {
+      "what": "Text blocks should align in the upper-left corner of established margin lines",
+      "specificity": "exact",
+      "category": "alignment",
+      "applies_to": "all text",
+      "verbatim": "Text blocks may span multiple columns and rows, but they should always align in the upper-left corner of established margin lines."
+    },
+    {
+      "what": "Do not create the logotype by typing 'Microsoft' in Segoe font; use the provided artwork",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "logotype",
+      "verbatim": "dont create the logotype by typing \"Microsoft\" in Segoe font. Use the provided artwork."
+    },
+    {
+      "what": "Logotype uses the Segoe typeface",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "logotype",
+      "verbatim": "the logotype that uses the Segoe typeface used in our products and marketing communications."
+    },
+    {
+      "what": "International font mapping for non-Latin scripts (e.g., YaHei for Simplified Chinese, Meiryo for Japanese, Malgun Gothic for Korean, etc.)",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "international / non-Latin text",
+      "verbatim": "We recommend specific fonts for use around the world."
+    },
+    {
+      "what": "Segoe UI Light for newsletter headlines at 34/40",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "newsletter headlines",
+      "verbatim": "Headline goes here, set in Segoe UI Light 34/40."
+    },
+    {
+      "what": "Segoe UI Light 20/24 in Cool Gray 11 for article headlines",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "article headlines",
+      "verbatim": "Headline goes here, one or two lines, Segoe UI Light 20/24, Cool Gray 11."
+    },
+    {
+      "what": "Segoe UI Regular 14/17 in Cool Gray 11 for article body text",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "article body text",
+      "verbatim": "Body text goes here in Segoe UI Regular 14/17 Cool Gray 11"
+    },
+    {
+      "what": "Segoe UI Regular Italic 14/17 in Cool Gray 11 for pull quotes",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "pull quotes",
+      "verbatim": "Pull quote text Segoe UI Regular Italic 14/17, Cool Gray 11."
+    },
+    {
+      "what": "Segoe UI Regular 12/18 for table of contents text",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "table of contents",
+      "verbatim": "Segoe UI Regular 12/18"
+    },
+    {
+      "what": "Segoe Light 18/24 for introductory paragraphs in print templates",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "introductory paragraphs",
+      "verbatim": "Introductory paragraph goes here, set in Segoe Light 18/24."
+    },
+    {
+      "what": "Segoe Regular 9/12 for body text in print datasheets/whitepapers",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "datasheet/whitepaper body copy",
+      "verbatim": "Body_no indent: Segoe Regular 9/12."
+    },
+    {
+      "what": "Segoe Bold 9/12 for subheads in print datasheets/whitepapers",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "datasheet/whitepaper subheads",
+      "verbatim": "Subhead. Segoe Bold 9/12."
+    },
+    {
+      "what": "Segoe Regular 9/12 for image captions; approximately 25-45 words",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "image captions",
+      "verbatim": "Image caption or sell head. Segoe Regular, 9/12. Approx. 25-45 words."
+    },
+    {
+      "what": "Segoe Semibold for bolded bullet heads in print templates",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "bullet list heads",
+      "verbatim": "Bolded bullet head should be Segoe Semibold."
+    },
+    {
+      "what": "Bullet list indent: Left indent 1 pica, First line indent -1 pica",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "bullet lists",
+      "verbatim": "Left in dent: 1p. First line indent: -1p."
+    },
+    {
+      "what": "Column width for body text in datasheets is 14 picas",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "datasheet body copy",
+      "verbatim": "Col umn width is 14 picas."
+    },
+    {
+      "what": "Type inside tiles should align to interior margins, not the tile grid",
+      "specificity": "exact",
+      "category": "alignment",
+      "applies_to": "type within tiles",
+      "verbatim": "Don't align type to the tile grid. It should align to the interior margins."
+    },
+    {
+      "what": "Use consistent internal margins for all elements within a layout",
+      "specificity": "qualitative",
+      "category": "spacing",
+      "applies_to": "all text in tiles",
+      "verbatim": "Don't use different internal margins for different elements with a layout. Using consistent margins allows all text and logo elements to align."
+    },
+    {
+      "what": "Logotype color should be present elsewhere in the composition (headline, illustration, lead brand logo)",
+      "specificity": "qualitative",
+      "category": "color",
+      "applies_to": "logotype",
+      "verbatim": "The selected logotype color should be present elsewhere in the composition, such as in the lead brand logo, an illustration, or a headline."
+    },
+    {
+      "what": "Use color logotype on white backgrounds, white logotype on color backgrounds",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "logotype",
+      "verbatim": "Use a color logotype on white backgrounds and a white logotype on color backgrounds."
+    },
+    {
+      "what": "On photo backgrounds, use color logotype on light images and white logotype on dark images",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "logotype",
+      "verbatim": "use a color logotype on light images and a white logotype on dark images."
+    },
+    {
+      "what": "Display version of logotype (without ink traps) should be used when M in logotype is more than 1 inch (25mm) tall",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "logotype",
+      "verbatim": "If the logo will be displayed at a size where the M in the logotype is more than 1 inch (25 mm) tall, use the display logo artwork."
+    },
+    {
+      "what": "Do not apply gradients, drop shadows, or other effects to the logotype",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "logotype",
+      "verbatim": "Don't apply gradients, dropshadows or other effects to the logotype"
+    },
+    {
+      "what": "Do not group the logotype with other text, product names, or product logos",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "logotype",
+      "verbatim": "Don't group the logotype with other text, product names, or product logos"
+    },
+    {
+      "what": "Identity system overview page shows Segoe Light, Segoe Regular, Segoe Bold as the three primary visual weights",
+      "specificity": "visual_only",
+      "category": "hierarchy",
+      "applies_to": "all text",
+      "verbatim": "Segoe Light / Segoe Regular / Segoe Bold"
+    },
+    {
+      "what": "Limit the number of type sizes to three whenever possible and keep type flush left (reiterated in layout section)",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "all text",
+      "verbatim": "Remember to limit the number of type sizes to three whenever possible, and keep type flush left."
+    },
+    {
+      "what": "Cool Gray 11 is used as the text color in digital/newsletter templates",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "headlines, body text (digital templates)",
+      "verbatim": "Cool Gray 11"
+    },
+    {
+      "what": "Short subhead for print templates: Segoe Regular 18/24",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "short subheads (print templates)",
+      "verbatim": "Short subhead in Segoe Regular 18/24."
+    }
+  ],
+  "meta": {
+    "brand_name": "Microsoft",
+    "document_type": "Visual Identity Guidelines (August 2012)",
+    "how_detailed_is_typography_section": "comprehensive",
+    "estimated_pages_on_typography": 10,
+    "notable_absences": [
+      "No explicit minimum or maximum font sizes for body copy (only relative proportions given)",
+      "No paragraph spacing or margin-below specifications",
+      "No guidance on type size for legal or disclaimer text",
+      "No specific line length or characters-per-line recommendation",
+      "No web-specific CSS or responsive typography guidance",
+      "No explicit fallback font stack when Segoe is unavailable",
+      "No guidance on italic usage outside of pull quotes",
+      "No specific color hex values assigned to type (only Cool Gray 11 mentioned for templates)",
+      "No underline, strikethrough, or decoration rules",
+      "No guidance on number/figure styles (old-style vs lining)",
+      "No specific rules for tagline typography",
+      "No maximum word count or character count for headlines"
+    ]
+  }
+}

@@ -1,0 +1,442 @@
+{
+  "data_points": [
+    {
+      "what": "TCCC Unity is the global typeface for The Coca-Cola Company",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "TCCC Unity is the new global typeface for The Coca-Cola Company"
+    },
+    {
+      "what": "Unity draws its personality from Coca-Cola's own archive and modernist American typography",
+      "specificity": "qualitative",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "Unity draws its personality from Coca-Cola's own archive and modernist American typography"
+    },
+    {
+      "what": "TCCC Unity is available in 9 weights: Light, Regular, Italic, Medium, Medium Condensed, Bold, Bold Italic, Bold Condensed, Black",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "TCCC Unity Light, TCCC Unity Regular, TCCC Unity Italic, TCCC Unity Medium, TCCC Unity Medium Condensed, TCCC Unity Bold, TCCC Unity Bold Italic, TCCC Unity Bold Condensed, TCCC Unity Black"
+    },
+    {
+      "what": "Different weights of the brand font can be deployed when needed",
+      "specificity": "qualitative",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "We can deploy different weights of our brand font when needed"
+    },
+    {
+      "what": "Unity communicates clearly across all applications: packaging, digital, cans, bottles, boxes, billboards, smartphones and experiential screens",
+      "specificity": "qualitative",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "Unity communicates clearly across all applications, from packaging to digital, cans, bottles and boxes to billboards, smartphones and experiential screens"
+    },
+    {
+      "what": "Unity Headline should be used on all text above 30pt in scale",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "headlines",
+      "verbatim": "Unity headline should be used on all text above 30pt in scale"
+    },
+    {
+      "what": "Unity Text should be used below 30pt in scale",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "body copy",
+      "verbatim": "All text below 30pt should be set in Unity Text"
+    },
+    {
+      "what": "Unity retains legibility even at reduced point sizes, perfect for small-print or mini-cans",
+      "specificity": "qualitative",
+      "category": "sizing",
+      "applies_to": "legal text",
+      "verbatim": "Flexible and scalable enough to be used for either body copy or headlines, Unity retains legibility even at reduced point sizes. Perfect for small-print or mini-cans."
+    },
+    {
+      "what": "Main Headlines always use Unity Medium",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "headlines",
+      "verbatim": "Main Headlines always use Unity Medium"
+    },
+    {
+      "what": "Sub-headlines use Unity Regular",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "sub-headlines",
+      "verbatim": "Sub in Regular"
+    },
+    {
+      "what": "Large regular text used for other important information with medium for emphasis",
+      "specificity": "qualitative",
+      "category": "hierarchy",
+      "applies_to": "large text",
+      "verbatim": "Use large regular text for other important information with medium for emphasis"
+    },
+    {
+      "what": "Body Copy always uses Unity Regular Text for clarity at small sizes",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "body copy",
+      "verbatim": "Body Copy always uses Unity Regular Text for clarity at small sizes"
+    },
+    {
+      "what": "Footnotes also use Unity Regular",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "footnotes",
+      "verbatim": "Unity Regular for footnotes too"
+    },
+    {
+      "what": "Messaging hierarchy example: Headline 76/80pt, Sub 44/48pt, Large Text 22/24pt, Body/Footnotes 14/16pt",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "all text",
+      "verbatim": "76/80pt, 44/48pt, 22/24pt, 14/16pt"
+    },
+    {
+      "what": "Typefaces use binary contrast color principle from primary palette to create structure, with a contrasting third color for highlights or call-outs",
+      "specificity": "qualitative",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "Our typefaces use the same color principles as our primary palette, using binary contrast to create structure, while a contrasting third color can be used for highlights or call-outs"
+    },
+    {
+      "what": "Do not rotate typography on extreme angles",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "Rotate typography on extreme angles"
+    },
+    {
+      "what": "Do not change the font to anything other than TCCC Unity Family",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "Change the font to anything other than TCCC Unity Family"
+    },
+    {
+      "what": "Do not use any other color than specified for type",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "Use any other color than specified"
+    },
+    {
+      "what": "Do not add any unwanted embellishments to type",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "Add any unwanted embellishments"
+    },
+    {
+      "what": "Do not add any visual effects to type",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "Add any visual effects"
+    },
+    {
+      "what": "Do not rearrange the typographic hierarchy",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "Rearrange the typographic hierarchy"
+    },
+    {
+      "what": "Do not outline typography unless directed",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "Outline typography unless directed"
+    },
+    {
+      "what": "Do not create challenging type layouts",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "Create challenging type layouts"
+    },
+    {
+      "what": "Always aim for clarity and consistency when laying out type. Use it to create friendly, logical, and readable text",
+      "specificity": "qualitative",
+      "category": "alignment",
+      "applies_to": "all text",
+      "verbatim": "Always aim for clarity and consistency when laying out our type. Use it to create friendly, logical, and readable text... not brash or challenging typographic design"
+    },
+    {
+      "what": "Spencerian Script is the primary trademark logotype, always white on red (primary) or red/black/white mono applications",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "trademark/logotype",
+      "verbatim": "Spencerian Script, Primary white on red"
+    },
+    {
+      "what": "The Spencerian Script has been integral to the brand for over 100 years",
+      "specificity": "qualitative",
+      "category": "font choice",
+      "applies_to": "trademark/logotype",
+      "verbatim": "An integral part of our brand for over 100 years, our 'Spencerian' script is one of the most widely recognized trademarks in the world"
+    },
+    {
+      "what": "Script can be colored using core brand palette of red, white and black only",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "trademark/logotype",
+      "verbatim": "Our script can be colored using our core brand palette of red, white and black"
+    },
+    {
+      "what": "Script must always retain its set dimensions and proportions",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "trademark/logotype",
+      "verbatim": "the script must always retain its set dimensions and proportions"
+    },
+    {
+      "what": "Minimum size for Spencerian Script: 16mm wide",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "trademark/logotype",
+      "verbatim": "Minimum Size 16mm wide"
+    },
+    {
+      "what": "Do not rotate the Script",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "trademark/logotype",
+      "verbatim": "Rotate our Script"
+    },
+    {
+      "what": "Do not distort the Script",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "trademark/logotype",
+      "verbatim": "Distort out Script"
+    },
+    {
+      "what": "Do not color the script other than directed (red, white, black)",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "trademark/logotype",
+      "verbatim": "Colour the script other than directed"
+    },
+    {
+      "what": "Do not use old version of the Script; make sure the 'l' loop is not missing",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "trademark/logotype",
+      "verbatim": "Use old version of the Script - make sure the 'l' loop isn't missing"
+    },
+    {
+      "what": "Do not add any visual effects to the Script",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "trademark/logotype",
+      "verbatim": "Add any visual effects to our Script"
+    },
+    {
+      "what": "Do not crop the Script other than directed",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "trademark/logotype",
+      "verbatim": "Crop our Script other that directed"
+    },
+    {
+      "what": "Do not outline the Script",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "trademark/logotype",
+      "verbatim": "Outline our Script"
+    },
+    {
+      "what": "Do not recompose the Script",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "trademark/logotype",
+      "verbatim": "Recompose our Script"
+    },
+    {
+      "what": "Registration mark updated from Helvetica to TCCC Unity Bold for Circle R",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "registration mark",
+      "verbatim": "From Helvetica To Unity Bold"
+    },
+    {
+      "what": "Always use TCCC Unity Bold for the Circle R and TCCC Unity Regular for the TM",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "registration mark",
+      "verbatim": "please always use TCCC Unity Bold for the Circle R and TCCC Unity Regular for for the TM"
+    },
+    {
+      "what": "A small-scale script requires a 1.5x registered trademark symbol to ensure it remains legible",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "registration mark",
+      "verbatim": "A small-scale script requires a 1.5x (registered) symbol to ensure it remains legible"
+    },
+    {
+      "what": "Registered trademark symbol scale varies by application: large-scale (billboards/signage), packaging/general, and stationary each have specific scales",
+      "specificity": "qualitative",
+      "category": "sizing",
+      "applies_to": "registration mark",
+      "verbatim": "01 Large-scale (billboards & signage), 02 Packaging & general, 03 Stationary"
+    },
+    {
+      "what": "Script cropping: when cropping the Script a pristine script must be present and legible on-pack or on the off-pack expression",
+      "specificity": "qualitative",
+      "category": "restrictions",
+      "applies_to": "trademark/logotype",
+      "verbatim": "When cropping the Script a pristine script must be present and legible on-pack or on the off-pack expression"
+    },
+    {
+      "what": "All script cropping executions are subject to exception request",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "trademark/logotype",
+      "verbatim": "All script cropping executions are subject to exception request"
+    },
+    {
+      "what": "International scripts: the trademark script has been translated both visually and verbally for markets using foreign scripts (Chinese Mandarin, Taiwan, Hebrew, Bengali, Hindi, Arabic Egypt, Japan, South Korea, Russia, Thailand)",
+      "specificity": "qualitative",
+      "category": "font choice",
+      "applies_to": "trademark/logotype",
+      "verbatim": "our trademark script has been translated both visually and verbally"
+    },
+    {
+      "what": "For markets using a foreign script on packaging, submit for approval of the script placement and size",
+      "specificity": "qualitative",
+      "category": "restrictions",
+      "applies_to": "trademark/logotype",
+      "verbatim": "For other markets using a foreign script on packaging, please submit for approval of the script placement and size"
+    },
+    {
+      "what": "Brand primary colors: Coca-Cola Red (RGB 244,0,0 / HEX #F40000 / CMYK 4,100,95,0), White (#FFFFFF), Black (#000000), Diet Coke Silver",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "Coca-Cola Red HEX #F40000, Coca-Cola White HEX #FFFFFF, Coca-Cola Black HEX #000000"
+    },
+    {
+      "what": "On-pack messaging is usually kept to a minimum; packaging speaks for itself",
+      "specificity": "qualitative",
+      "category": "hierarchy",
+      "applies_to": "packaging text",
+      "verbatim": "Our on-pack messaging is usually kept to a minimum, our packaging speaks for itself"
+    },
+    {
+      "what": "Variant text on packaging uses TCCC Unity in all-caps for product descriptors like ORIGINAL TASTE, ZERO SUGAR, CAFFEINE FREE",
+      "specificity": "exact",
+      "category": "casing",
+      "applies_to": "variant labels",
+      "verbatim": "ORIGINAL TASTE, ZERO SUGAR, CAFFEINE FREE"
+    },
+    {
+      "what": "Flavor names on packaging appear in title case (e.g., Cherry, Vanilla, Orange Vanilla)",
+      "specificity": "exact",
+      "category": "casing",
+      "applies_to": "flavor labels",
+      "verbatim": "Cherry, Vanilla, Orange Vanilla, Cherry Vanilla"
+    },
+    {
+      "what": "Recycle Me messaging line is flexible and conversational, set in smaller copy",
+      "specificity": "qualitative",
+      "category": "hierarchy",
+      "applies_to": "recycling text",
+      "verbatim": "The smaller line of copy is flexible and conversational"
+    },
+    {
+      "what": "Recycle messaging follows the sugar variant color theory (different colors for Original Taste, Zero Sugar, Light/Diet Coke)",
+      "specificity": "qualitative",
+      "category": "color",
+      "applies_to": "recycling text",
+      "verbatim": "Recycle Me messaging follows the sugar variant colour theory"
+    },
+    {
+      "what": "Design principle of Restraint: uncluttered layout, edited and crafted, timeless beauty",
+      "specificity": "qualitative",
+      "category": "alignment",
+      "applies_to": "all text",
+      "verbatim": "Uncluttered layout, Edited and crafted, Timeless beauty"
+    },
+    {
+      "what": "TCCC Unity font is available for download from a Box link for all available weights and styles",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "Please see the following link to download all available weights and styles of TCCC Unity"
+    },
+    {
+      "what": "Single solid color within the script creates maximum contrast, stand-out, and impact",
+      "specificity": "qualitative",
+      "category": "color",
+      "applies_to": "trademark/logotype",
+      "verbatim": "This single, solid colour within our script creates maximum contrast, stand-out, and impact"
+    },
+    {
+      "what": "On packaging, contrasting script color also becomes a navigational tool helping to indicate product flavors and variants",
+      "specificity": "qualitative",
+      "category": "color",
+      "applies_to": "trademark/logotype",
+      "verbatim": "On packaging, our contrasting script colour also becomes a navigational tool, helping to indicate product flavors and variants"
+    },
+    {
+      "what": "Arden Square variant labels use TCCC Unity typeface in all-caps tracking for descriptor text",
+      "specificity": "visual_only",
+      "category": "spacing",
+      "applies_to": "variant labels",
+      "verbatim": "ORIGINAL TASTE, ZERO SUGAR, CAFFEINE FREE"
+    },
+    {
+      "what": "Spencerian Script is always bold, always brilliant, and always unmistakably Coca-Cola",
+      "specificity": "qualitative",
+      "category": "font choice",
+      "applies_to": "trademark/logotype",
+      "verbatim": "Always bold, always brilliant, and always, unmistakably, Coca-Cola"
+    },
+    {
+      "what": "Trademark squares minimum size: 22mm wide",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "trademark squares",
+      "verbatim": "Minimum Size 22mm wide"
+    },
+    {
+      "what": "Copyright statement must always accompany packaging covering all Trademarks and content",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "legal text",
+      "verbatim": "Always accompany on pack with the copyright statement somewhere on each package that covers all our Trademarks and content"
+    }
+  ],
+  "meta": {
+    "brand_name": "Coca-Cola",
+    "document_type": "Coca-Cola Icon Design System (Global Design System / Trademark Variant System)",
+    "document_version": "1.0",
+    "document_date": "30 September, 2020",
+    "how_detailed_is_typography_section": "moderate",
+    "estimated_pages_on_typography": 7,
+    "typography_pages": "Pages 32-42 (The Typeface section), with additional type-related guidance scattered in Script (pages 17-32) and Voice (pages 62-67) sections",
+    "notable_absences": [
+      "No specific line-height or leading values beyond the 4 example sizes (76/80, 44/48, 22/24, 14/16)",
+      "No letter-spacing or tracking specifications",
+      "No paragraph spacing rules",
+      "No specific body copy minimum font size (only the 30pt threshold between Headline and Text variants)",
+      "No web/digital-specific typography guidelines (font-size in px/rem, responsive breakpoints)",
+      "No accessibility contrast ratio requirements for text",
+      "No guidance on font fallback/system font substitution",
+      "No specification for italic or bold italic usage contexts beyond listing them as available weights",
+      "No specific alignment rules (left, center, right, justified)",
+      "No maximum line-length or characters-per-line guidance",
+      "No kerning or optical sizing instructions",
+      "No guidance on type over photography or complex backgrounds",
+      "No language-specific typography rules beyond script localization for the trademark",
+      "No specification for condensed weight usage contexts (Medium Condensed, Bold Condensed)"
+    ]
+  }
+}

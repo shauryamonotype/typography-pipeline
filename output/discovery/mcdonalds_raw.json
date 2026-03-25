@@ -1,0 +1,398 @@
+{
+  "typography_findings": [
+    {
+      "what": "Speedee is the custom, proprietary typeface to unify McDonald's global voice",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "A custom, proprietary typeface to unify our global voice—available in three weights."
+    },
+    {
+      "what": "Speedee is available in three weights: Bold, Regular, and Light",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "Speedee is available in three weights (bold, regular and light) and two styles (full width and condensed). All sets include italics."
+    },
+    {
+      "what": "Speedee is available in two styles: full width and condensed",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "Speedee is available in three weights (bold, regular and light) and two styles (full width and condensed). All sets include italics."
+    },
+    {
+      "what": "All Speedee sets include italics",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "All sets include italics."
+    },
+    {
+      "what": "Speedee Bold is the designated weight for headlines",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "headlines",
+      "verbatim": "Speedee Bold"
+    },
+    {
+      "what": "Speedee Regular is recommended for subheads",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "subheads",
+      "verbatim": "Speedee Regular is great for subheads."
+    },
+    {
+      "what": "Use Speedee Bold for emphasis within body copy",
+      "specificity": "qualitative",
+      "category": "hierarchy",
+      "applies_to": "body copy",
+      "verbatim": "Use Speedee Bold for emphasis."
+    },
+    {
+      "what": "Speedee Regular and Light are recommended for body copy and information-heavy applications",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "body copy",
+      "verbatim": "Speedee Regular and Light are perfect for body copy and other applications where we're conveying lots of information at once."
+    },
+    {
+      "what": "Speedee Bold should not be used in large amounts of body copy; only for emphasis",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "body copy",
+      "verbatim": "Though Speedee Bold is highly legible, it can be difficult to read in large amounts. Use Bold in body copy only for emphasis."
+    },
+    {
+      "what": "Speedee Condensed is only for functional purposes such as legal text",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "legal text",
+      "verbatim": "Speedee Condensed is only for functional purposes such as legal."
+    },
+    {
+      "what": "Headlines should be kept short and sweet",
+      "specificity": "qualitative",
+      "category": "sizing",
+      "applies_to": "headlines",
+      "verbatim": "Keep headlines short and sweet."
+    },
+    {
+      "what": "Comfortable line spacing is important for legibility and consistency (visual examples of too tight, just right, and too spaced out provided)",
+      "specificity": "visual_only",
+      "category": "spacing",
+      "applies_to": "all text",
+      "verbatim": "Comfortable line spacing is important for legibility and consistency."
+    },
+    {
+      "what": "Italics are reserved for Latin words, movie titles, etc.",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "Italics are used for Latin words, movie titles, etc."
+    },
+    {
+      "what": "Do not use Gold or Red in body copy for print or digital media",
+      "specificity": "negative",
+      "category": "color",
+      "applies_to": "body copy",
+      "verbatim": "Do not use Gold, or Red in body copy in either print or digital media."
+    },
+    {
+      "what": "Black is only used for type in the new visual identity (no longer a core brand color)",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "Black is no longer a core color of our masterbrand. It is only used for type in our new visual identity."
+    },
+    {
+      "what": "Print color application: Black, Red and Gold type on white background",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "headlines",
+      "verbatim": "Black, Red and Gold type on white."
+    },
+    {
+      "what": "Print color application: Black and Red type on white (body copy context)",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "body copy",
+      "verbatim": "Black and Red type on white."
+    },
+    {
+      "what": "Print color application: Black, white and Red type on Gold background",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "headlines",
+      "verbatim": "Black, white and Red type on Gold."
+    },
+    {
+      "what": "Print color application: Black type on Gold background (body copy context)",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "body copy",
+      "verbatim": "Black type on Gold."
+    },
+    {
+      "what": "Print color application: Black or Red type on light photography",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "Black or Red type on light photography."
+    },
+    {
+      "what": "Print color application: White or Gold type on dark photography",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "White or Gold type on dark photography."
+    },
+    {
+      "what": "Print color application: White or Gold type on Red background",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "White or Gold type on Red."
+    },
+    {
+      "what": "Digital color application: Black and Red type on white",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "Black and Red type on white."
+    },
+    {
+      "what": "Digital color application: Black or Red type on light photography",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "Black or Red type on light photography."
+    },
+    {
+      "what": "Digital color application: White type on dark photography",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "White type on dark photography."
+    },
+    {
+      "what": "Digital color application: White type on Red background",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "White type on Red."
+    },
+    {
+      "what": "Avoid Gold type on Red in digital contexts",
+      "specificity": "negative",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "Avoid Gold type on Red in digital contexts."
+    },
+    {
+      "what": "Avoid Gold type on white in digital contexts",
+      "specificity": "negative",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "Avoid Gold type on white in digital contexts."
+    },
+    {
+      "what": "Avoid Red and white type on Gold in digital contexts",
+      "specificity": "negative",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "Avoid Red and white type on Gold in digital contexts."
+    },
+    {
+      "what": "Digital type color restrictions are to ensure legibility for those with limited vision",
+      "specificity": "qualitative",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "The following applies to consumer-facing digital media to ensure legibility for those with limited vision."
+    },
+    {
+      "what": "Activations must comply with accessibility standards; reference webaim.org contrast checker",
+      "specificity": "qualitative",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "Ensure that activations comply with accessibility standards for your region. For further guidance, please refer to webaim.org/resources/contrastchecker for compliancy standards."
+    },
+    {
+      "what": "McDonald's Gold can be used as a highlight color on internal communications to create hierarchy and emphasis",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "internal communications",
+      "verbatim": "On internal communications, McDonald's Gold can be used as a highlight color to create hierarchy and add emphasis."
+    },
+    {
+      "what": "Red can be used as a typographic accent (listed as a technique for applying Red accents)",
+      "specificity": "qualitative",
+      "category": "color",
+      "applies_to": "headlines",
+      "verbatim": "Typography"
+    },
+    {
+      "what": "Speedee is inspired by the Golden Arches and adds brand personality to text",
+      "specificity": "qualitative",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "Inspired by the Golden Arches, Speedee adds a touch of our personality to everything we say."
+    },
+    {
+      "what": "One global font, one global voice -- Speedee is mandated globally",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "One global font. One global voice."
+    },
+    {
+      "what": "Instead of using a different typeface, use Speedee's flexibility for various type treatments",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "Instead of using a different typeface, Speedee has the flexibility to suit various type treatments."
+    },
+    {
+      "what": "Speedee currently supports Latin-based languages only",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "Speedee currently supports Latin-based languages."
+    },
+    {
+      "what": "Aktiv Grotesk is the fallback font for non-Latin characters (Arabic, Cyrillic, Mandarin, Hebrew)",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "non-Latin text",
+      "verbatim": "Please use the Aktiv Grotesk font for non-Latin characters, such as Arabic, Cyrillic, Mandarin and Hebrew. Visit DaltonMaag.com to purchase Aktiv Grotesk."
+    },
+    {
+      "what": "Wordmark is only ever used as black or white",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "wordmark",
+      "verbatim": "The wordmark is only ever used as black or white."
+    },
+    {
+      "what": "Do not modify the wordmark in any way",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "wordmark",
+      "verbatim": "Do not modify the wordmark in any way."
+    },
+    {
+      "what": "Do not lock the wordmark up with the Golden Arches",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "wordmark",
+      "verbatim": "Do not lock the wordmark up with the Golden Arches."
+    },
+    {
+      "what": "Wordmark minimum height: Print 3mm, Digital 8px",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "wordmark",
+      "verbatim": "Minimum height Print 3 mm Digital 8 px"
+    },
+    {
+      "what": "Wordmark clearspace is equal to the height of the 'o' in the McDonald's wordmark",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "wordmark",
+      "verbatim": "Clearspace is equal to the height of the \"o\" of the McDonald's wordmark."
+    },
+    {
+      "what": "Tagline 'i'm lovin' it' clearspace is equal to the height of the 'o' in 'lovin'",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "tagline",
+      "verbatim": "Clearspace is equal to the height of the \"o\" of the word \"lovin'.\""
+    },
+    {
+      "what": "Tagline minimum height: Print 3mm, Digital 8px",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "tagline",
+      "verbatim": "Minimum height Print 3 mm Digital 8 px"
+    },
+    {
+      "what": "Use the tagline art as provided; do not modify",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "tagline",
+      "verbatim": "Use the tagline art as it is provided."
+    },
+    {
+      "what": "Do not lock the tagline up with the Golden Arches or the Token",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "tagline",
+      "verbatim": "Do not lock the tagline up with the Golden Arches or the Token."
+    },
+    {
+      "what": "When using Playful Patterns, try to include Red accents through Red font color",
+      "specificity": "qualitative",
+      "category": "color",
+      "applies_to": "headlines",
+      "verbatim": "When using patterns, try to include Red accents through Red font color, inclusion of the Token or our iconic packaging."
+    },
+    {
+      "what": "Speedee full variant list: Speedee Bold, Speedee Regular, Speedee Light, Speedee Condensed Bold, Speedee Condensed Regular, Speedee Condensed Light",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "Speedee Bold Speedee Regular Speedee Light Speedee Condensed Bold Speedee Condensed Regular Speedee Condensed Light"
+    },
+    {
+      "what": "Character set includes numerals 0-9 and special characters: $, pound, euro, &, #, %, ., ;, quotes, !, ?",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "1234567890 $£€&#%.;''!?"
+    },
+    {
+      "what": "McDonald's Gold color spec for type: PMS 1235 C / 122 U, CMYK 0.29.96.0, RGB 255.188.13, HEX FFBC0D",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "headlines",
+      "verbatim": "McDonald's Gold PMS Coated: 1235 C Uncoated: 122 U CMYK 0.29.96.0 RGB 255.188.13 HEX FFBC0D"
+    },
+    {
+      "what": "McDonald's Red color spec for type: PMS 2035 C, CMYK 0.100.95.0, RGB 219.0.7, HEX DB0007",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "headlines",
+      "verbatim": "McDonald's Red PMS 2035 C CMYK 0.100.95.0 RGB 219.0.7 HEX DB0007"
+    },
+    {
+      "what": "Black color spec for type: CMYK 0.0.0.100, RGB 0.0.0, HEX 000000",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "body copy",
+      "verbatim": "Black CMYK 0.0.0.100 RGB 0.0.0 HEX 000000"
+    }
+  ],
+  "meta": {
+    "brand_name": "McDonald's",
+    "document_type": "Feel-Good Design Cheatsheets (brand guidelines summary)",
+    "how_detailed_is_typography_section": "moderate",
+    "estimated_pages_on_typography": 1,
+    "notable_absences": [
+      "No specific font sizes (pt/px) for headlines, subheads, or body copy",
+      "No numeric line-height or leading values (only visual examples of too tight / just right / too spaced out)",
+      "No letter-spacing or tracking values",
+      "No paragraph spacing specifications",
+      "No type scale or modular scale defined",
+      "No specific alignment rules (left, center, right, justified)",
+      "No casing rules (uppercase, sentence case, title case)",
+      "No maximum line length or characters-per-line guidance",
+      "No font pairing rules beyond Speedee + Aktiv Grotesk for non-Latin",
+      "No responsive or breakpoint-based sizing guidance",
+      "No hierarchy scale showing relative sizes of H1-H6 or equivalent",
+      "No kerning or optical alignment specifications",
+      "No web font loading or performance guidance",
+      "No fallback font stack for digital (only non-Latin fallback specified)",
+      "Document is a cheatsheet summary; full typography guidance references Design.McDonalds.com"
+    ]
+  }
+}

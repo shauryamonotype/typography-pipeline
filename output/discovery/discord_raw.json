@@ -1,0 +1,437 @@
+{
+  "typography_data_points": [
+    {
+      "what": "Primary typeface is Ginto Nord",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "headlines",
+      "verbatim": "Primary Typeface: Ginto Nord. Our primary typeface is Ginto Nord, an exuberant geometric-humanist typeface that delights in tension, especially its own tension between circular and rectangular forms."
+    },
+    {
+      "what": "Secondary typeface is Whitney",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "body copy",
+      "verbatim": "Secondary Typeface: Whitney. Our secondary typeface is Whitney. It bridges the divide between editorial mainstays such as News Gothic (1908), which is an American gothic typeface, and signage application standards such as Frutiger (1975), which is a European humanist typeface."
+    },
+    {
+      "what": "Typography system consists of exactly two font families",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "Our typography consists of two font families, Ginto Nord and Whitney."
+    },
+    {
+      "what": "Fallback for Ginto Nord is Poppins Black (all caps)",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "headlines",
+      "verbatim": "Ginto Nord could be replaced with Poppins Black (all caps)."
+    },
+    {
+      "what": "Fallback for Whitney is Roboto Normal",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "body copy",
+      "verbatim": "Whitney could be replaced with Roboto Normal."
+    },
+    {
+      "what": "Typestyles consist of headline styles and a paragraph style",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "all text",
+      "verbatim": "Our typestyles consists of headlines styles & a paragraph style."
+    },
+    {
+      "what": "Headlines always use Ginto Nord",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "headlines",
+      "verbatim": "We always use Ginto Nord for our headline style, since it's our primary typeface."
+    },
+    {
+      "what": "Headlines are always written in uppercase",
+      "specificity": "exact",
+      "category": "casing",
+      "applies_to": "headlines",
+      "verbatim": "Headlines are always written in uppercase"
+    },
+    {
+      "what": "Ultra Headline uses Ginto Nord Ultra weight",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "ultra headlines",
+      "verbatim": "Ultra Headline. Typeface: Ginto Nord. Font-weight: Ultra. To be used for short and large headlines as for instance tagline."
+    },
+    {
+      "what": "Primary Headline uses Ginto Nord Black weight",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "primary headlines",
+      "verbatim": "Primary Headline. Typeface: Ginto Nord. Font-weight: Black. To be used for all headlines."
+    },
+    {
+      "what": "Secondary Headline uses Whitney in Book, Book Italic, Semibold, Semibold Italic",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "secondary headlines",
+      "verbatim": "Secondary Headline. Typeface: Whitney. Font-weight: Book, Book Italic, Semibold, Semibold Italic. To be used in combination with the primary headline."
+    },
+    {
+      "what": "Paragraphs always use Whitney for best legibility",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "body copy",
+      "verbatim": "For our paragraph style we always use Whitney to achieve the best legibility. This applies to all supporting text as well."
+    },
+    {
+      "what": "Ultra Headline example sizing: 90pt",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "ultra headlines",
+      "verbatim": "Ultra Headline | Example: 90pt / Line-height 80% with some copy, 95% with a bit more copy / Letter-spacing 0%"
+    },
+    {
+      "what": "Primary Headline example sizing: 50pt",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "primary headlines",
+      "verbatim": "Primary Headline | Example: 50pt / Line-height: 90% with some copy, 110% with a bit more copy / Letter-spacing 0%"
+    },
+    {
+      "what": "Secondary Headline example sizing: 24pt",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "secondary headlines",
+      "verbatim": "Secondary Headline | Example: 24pt/ Line-height 90% / Letter-spacing 0%"
+    },
+    {
+      "what": "Paragraph text example sizing: 15pt",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "body copy",
+      "verbatim": "Paragraph Text | Example: 15pt / Line-height: 130% / Letter-spacing 0%"
+    },
+    {
+      "what": "Ultra Headline short copy line-height: 80%",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "ultra headlines",
+      "verbatim": "Ultra Headline - Short copy. Ginto Nord Ultra / 80% line height"
+    },
+    {
+      "what": "Ultra Headline longer copy line-height: 95%",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "ultra headlines",
+      "verbatim": "Ultra Headline - Longer copy. Ginto Nord Ultra / 95% line height"
+    },
+    {
+      "what": "Primary Headline short copy line-height: 90%",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "primary headlines",
+      "verbatim": "Primary Headline - Short copy. Ginto Nord Black / 90% line height"
+    },
+    {
+      "what": "Primary Headline longer copy line-height: 110%",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "primary headlines",
+      "verbatim": "Primary Headline - Longer copy. Ginto Nord Black / 110% line height"
+    },
+    {
+      "what": "Secondary Headline line-height: 90%",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "secondary headlines",
+      "verbatim": "Secondary Headline | Example: 24pt/ Line-height 90% / Letter-spacing 0%"
+    },
+    {
+      "what": "Paragraph line-height: 130% (example spec) and 135% (rule)",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "body copy",
+      "verbatim": "For our paragraph style we should always follow a line-height of 135%."
+    },
+    {
+      "what": "Letter-spacing 0% for all typestyles",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "all text",
+      "verbatim": "Letter-spacing 0%"
+    },
+    {
+      "what": "Headline fonts work best with less than 100% line height for compact feeling",
+      "specificity": "qualitative",
+      "category": "spacing",
+      "applies_to": "headlines",
+      "verbatim": "Our headline fonts work best with less than 100% line height, because it is important to give it a compact feeling."
+    },
+    {
+      "what": "Paragraph text line length should be 50-75 characters or about 11 words",
+      "specificity": "range",
+      "category": "spacing",
+      "applies_to": "body copy",
+      "verbatim": "Generally a line of type in a paragraph should be between 50 and 75 characters long, or about 11 words in English"
+    },
+    {
+      "what": "Manually adjust baseline of commas in headlines for legibility",
+      "specificity": "qualitative",
+      "category": "spacing",
+      "applies_to": "headlines",
+      "verbatim": "When writing primary headlines with commas, please manually adjust the baseline of the comma."
+    },
+    {
+      "what": "Comma baseline shift needed because commas blend with letters underneath at tight line-heights",
+      "specificity": "qualitative",
+      "category": "spacing",
+      "applies_to": "primary headlines",
+      "verbatim": "In this example the comma has been slightly moved up to clear up some space from the letters below. This brings clear legibility to all letters in the text"
+    },
+    {
+      "what": "Text-only layouts should be center-aligned",
+      "specificity": "exact",
+      "category": "alignment",
+      "applies_to": "all text",
+      "verbatim": "Our text should be placed in the centre when used in a text only layout"
+    },
+    {
+      "what": "Portrait layouts: text below the visual, center-aligned",
+      "specificity": "exact",
+      "category": "alignment",
+      "applies_to": "all text",
+      "verbatim": "In portrait ratios, text will be placed below the visual, aligned in the centre"
+    },
+    {
+      "what": "Landscape layouts: text next to the visual, left-aligned",
+      "specificity": "exact",
+      "category": "alignment",
+      "applies_to": "all text",
+      "verbatim": "In landscape ratios text will be placed right next to the visual, aligned to the left"
+    },
+    {
+      "what": "Ginto Nord Ultra header should always be center-aligned in layout",
+      "specificity": "exact",
+      "category": "alignment",
+      "applies_to": "ultra headlines",
+      "verbatim": "Ginto Nord Ultra header should always be aligned in the centre of layout."
+    },
+    {
+      "what": "Text is centrally aligned when used as standalone content",
+      "specificity": "exact",
+      "category": "alignment",
+      "applies_to": "all text",
+      "verbatim": "Text is centrally aligned when used as standalone content"
+    },
+    {
+      "what": "Do not warp, modify, or distort text in static layouts",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "In no way should still text be modified or distorted."
+    },
+    {
+      "what": "Do not combine text styles within sentences",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "Don't combine text styles within sentences. When using full sentences, never mix various text styles within the same sentence"
+    },
+    {
+      "what": "Always apply provided line heights and kerning for consistency",
+      "specificity": "qualitative",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "Apply the right text style setting. Provided line heights and kerning should always be applied to create consistency"
+    },
+    {
+      "what": "In motion, text distortion is allowed during transitions but not at rest",
+      "specificity": "qualitative",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "In motion we distort the elements on the screen, but we never use that for static layouts."
+    },
+    {
+      "what": "Freeze text on motion frames -- no distortion on static layouts",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "all text",
+      "verbatim": "Freeze the text on motion frames. In motion we distort the elements on the screen, but we never use that for static layouts."
+    },
+    {
+      "what": "Do not use color to highlight individual words in text",
+      "specificity": "negative",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "Do not use color to highlight words in text."
+    },
+    {
+      "what": "White text gives the highest contrast on brand color backgrounds",
+      "specificity": "qualitative",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "Text in white gives the highest contrast"
+    },
+    {
+      "what": "Text color is the second layer in the color scheme system (background, text, decorative)",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "Background Color. Text Color. Decorative Color."
+    },
+    {
+      "what": "Color pairings to avoid for text readability: White+Yellow, Fuchsia+Red, Blurple+Fuchsia, Fuchsia+Green, Yellow+Green",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "These colors don't work well when text is applied on top of them."
+    },
+    {
+      "what": "Suggested color pairings for text: Blurple+White, Blurple+Black, Blurple+Green, Blurple+Yellow, Fuchsia+White, Fuchsia+Yellow, Red+White",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "Here is a collection of suggested color pairings. These colors work well on-top of each other and provide enough contrast for the reader."
+    },
+    {
+      "what": "White should be avoided as background color in brand communications",
+      "specificity": "negative",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "white should be avoided as background color in brand communications"
+    },
+    {
+      "what": "Text lockup patterns: Ultra + primary headline + body; Ultra (adjusted line height) + body; Label + secondary headline + body; Ultra + secondary headline",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "all text",
+      "verbatim": "A few examples on how to combine our headlines styles and paragraph style. Ultra, primary headline, body text. Ultra (adjusted line height), body text. Label, secondary headline, body text. Ultra, secondary headline."
+    },
+    {
+      "what": "User quotes style 1: avatar next to quote, no quotation marks, include user name and tag with reactions",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "user quotes",
+      "verbatim": "Quote with avatar. Show the user avatar next to the quote as your preferred option whenever possible. Hide the quotation marks since it's clear that it's coming from a user. Do not forget the users name and tag below, together with reactions"
+    },
+    {
+      "what": "User quotes style 2: quotation marks with hanging opening mark, no avatar",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "user quotes",
+      "verbatim": "Quote without avatar. When the user avatar isn't available, fall back on this option. Then we simple add quotation marks to the quote. Please note that the opening mark should be hanging in order to align the text with the other elements."
+    },
+    {
+      "what": "Tagline 'Imagine a Place' text size defined by x-height of the wordmark",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "tagline",
+      "verbatim": "The text size of 'Imagine a Place' is defined by the x-height of the wordmark"
+    },
+    {
+      "what": "Tagline preferred as two lines for compact visual element",
+      "specificity": "qualitative",
+      "category": "alignment",
+      "applies_to": "tagline",
+      "verbatim": "We prefer to devide our tagline 'Imagine a Place' into two lines. By doing so, it creates a strong and compact visual element."
+    },
+    {
+      "what": "Tagline on one line for extra-wide layouts",
+      "specificity": "exact",
+      "category": "alignment",
+      "applies_to": "tagline",
+      "verbatim": "When working with extra wide layouts, put the tagline on one line to ensure the best legibility and to make a bold statement."
+    },
+    {
+      "what": "3D type variations used for special occasions only, with purpose and as part of bigger initiative",
+      "specificity": "qualitative",
+      "category": "restrictions",
+      "applies_to": "3D type",
+      "verbatim": "We use 3D type animations for special occasions, aiming to create variety to our layouts and celebrate key moments and communities. It should always be used with purpose and part of a bigger initiative."
+    },
+    {
+      "what": "Small logo/wordmark version used below 80px x 15px (60pt x 11.25pt) with optimized kerning",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "wordmark",
+      "verbatim": "For smaller sizes we have optimized the kerning to increase legibility. This would be used for placement below 80px x 15px (60pt x 11.25pt)."
+    },
+    {
+      "what": "Whitney described as having compact forms, broad x-height, ample counters and open shapes",
+      "specificity": "qualitative",
+      "category": "font choice",
+      "applies_to": "body copy",
+      "verbatim": "its compact forms and broad x-height use space efficiently, and its ample counters and open shapes make it clear under any circumstances."
+    },
+    {
+      "what": "Ginto Nord described as geometric-humanist, tension between circular and rectangular forms",
+      "specificity": "qualitative",
+      "category": "font choice",
+      "applies_to": "headlines",
+      "verbatim": "an exuberant geometric-humanist typeface that delights in tension, especially its own tension between circular and rectangular forms"
+    },
+    {
+      "what": "Ginto Nord Medium weight used for secondary headline tier (shown in specimens)",
+      "specificity": "visual_only",
+      "category": "hierarchy",
+      "applies_to": "secondary headlines",
+      "verbatim": "GINTO NORD MEDIUM"
+    },
+    {
+      "what": "Give enough whitespace around text for breathing room",
+      "specificity": "qualitative",
+      "category": "spacing",
+      "applies_to": "all text",
+      "verbatim": "Enought whitespace has been applied to let the text breathe"
+    },
+    {
+      "what": "Reactions use mainly white text on 25% transparent white background; on yellow background use 60% transparent white background with Blurple text",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "UI reactions text",
+      "verbatim": "Use mainly white text on a 25% transparent white background for the Reactions. If they are on yellow background, use 60% transparent white background on Blurple text."
+    },
+    {
+      "what": "Do not mix more than one color scheme in an animated multi-frame communication",
+      "specificity": "negative",
+      "category": "color",
+      "applies_to": "all text",
+      "verbatim": "In an animated communication made of multiple frames, do not mix more than one color scheme"
+    },
+    {
+      "what": "Tagline should not be repeated if already integrated into the headline",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "tagline",
+      "verbatim": "The tagline is sometimes integrated into the headline in the layout. In this case, the tagline shouldn't be repeated a second time"
+    },
+    {
+      "what": "Dynamic text placement is allowed when it adds value, such as chat functionality layouts",
+      "specificity": "qualitative",
+      "category": "alignment",
+      "applies_to": "all text",
+      "verbatim": "The text placement is allowed to be more dynamic when it adds value. For example, when talking about chat functionality in layouts."
+    }
+  ],
+  "meta": {
+    "brand_name": "Discord",
+    "document_type": "Brand Guidelines v1.0",
+    "how_detailed_is_typography_section": "comprehensive",
+    "estimated_pages_on_typography": 12,
+    "notable_absences": [
+      "No minimum font size specified for body or headline text",
+      "No responsive/web-specific sizing scale or breakpoint guidance",
+      "No specific tracking/kerning values beyond 0% letter-spacing",
+      "No guidance on font file formats (OTF, WOFF, etc.) or web font loading",
+      "No accessibility-specific contrast ratios (WCAG) for text",
+      "No explicit weight ramp or full list of available weights for either family",
+      "No guidance on underline, strikethrough, or other text decoration styles",
+      "No numbered spacing scale or grid system for text margins/padding",
+      "No dark mode or light mode text color specifications beyond product UI",
+      "No guidance on text in illustrations or iconography",
+      "No language-specific or internationalization typography rules",
+      "Paragraph line-height listed as both 130% (specimen) and 135% (rule text) with no clarification"
+    ]
+  }
+}

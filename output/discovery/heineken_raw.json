@@ -1,0 +1,244 @@
+{
+  "typography_data_points": [
+    {
+      "what": "Heineken word mark uses a characteristic typeface with smiling e's",
+      "specificity": "qualitative",
+      "category": "font choice",
+      "applies_to": "logo word mark",
+      "verbatim": "White Heineken\u00ae word mark in the characteristic typeface with smiling e\u2019s, plus registered trade mark \u00ae."
+    },
+    {
+      "what": "The Heineken word mark typeface is a custom/proprietary logotype featuring distinctively tilted 'e' characters that appear to smile",
+      "specificity": "visual_only",
+      "category": "font choice",
+      "applies_to": "logo word mark",
+      "verbatim": "White Heineken\u00ae word mark in the characteristic typeface with smiling e\u2019s"
+    },
+    {
+      "what": "The smiling 'e' is a protected trademark element and must never be used in isolation",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "logo word mark",
+      "verbatim": "Never use logo elements in isolation. For example: never use a smiling \u2018e\u2019 in isolation, never use the red star in isolation, never use other coloured stars in isolation. It weakens our trade mark protection significantly."
+    },
+    {
+      "what": "The H character from the word mark must never be used in isolation",
+      "specificity": "negative",
+      "category": "restrictions",
+      "applies_to": "logo word mark",
+      "verbatim": "do not use the star in isolation, nor the smiling e or the H"
+    },
+    {
+      "what": "EST. 1873 text appears left and right of the star in the logo",
+      "specificity": "exact",
+      "category": "hierarchy",
+      "applies_to": "logo supporting text",
+      "verbatim": "EST. 1873 refers to the year the brand was born in Amsterdam."
+    },
+    {
+      "what": "The text EST. 1873 was added to show the birth-year of the brand as part of the design evolution",
+      "specificity": "qualitative",
+      "category": "hierarchy",
+      "applies_to": "logo supporting text",
+      "verbatim": "the text EST. 1873 left and right of the star to show the birth-year of the brand"
+    },
+    {
+      "what": "Logo clearance area is measured in units of the H character height from the word mark",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "logo word mark",
+      "verbatim": "H (height of \u2018H\u2019)"
+    },
+    {
+      "what": "Brand logo clearance: 3/4 H on top and sides, 1 H below (where H = height of the H character in the word mark)",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "brand logo",
+      "verbatim": "\u00be H ... 1 H (height of \u2018H\u2019)"
+    },
+    {
+      "what": "Original lager / 0.0 / Light logo clearance: 1 1/4 H top and sides, 2 1/4 H below, 1/4 H internal spacing",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "product logos (original lager, 0.0, light)",
+      "verbatim": "1 \u00bc H ... 2 \u00bc H ... \u00bc H"
+    },
+    {
+      "what": "Registered trademark symbol \u00ae must always accompany the Heineken word mark",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "all text instances of Heineken",
+      "verbatim": "plus registered trade mark \u00ae"
+    },
+    {
+      "what": "The word mark color is white when reversed on green backgrounds (preferred usage)",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "logo word mark",
+      "verbatim": "White Heineken\u00ae word mark in the characteristic typeface"
+    },
+    {
+      "what": "The word mark color is green (Heineken Green) for the Light logo on white backgrounds",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "light logo word mark",
+      "verbatim": "Green Heineken\u00ae word mark in the characteristic typeface with smiling e\u2019s"
+    },
+    {
+      "what": "The 0.0 designation uses an especially designed custom typographic treatment",
+      "specificity": "visual_only",
+      "category": "font choice",
+      "applies_to": "0.0 product logo",
+      "verbatim": "The especially designed word 0.0 clearly shows it\u2019s a 0.0 lager beer."
+    },
+    {
+      "what": "The LIGHT designation uses an especially designed custom typographic treatment",
+      "specificity": "visual_only",
+      "category": "font choice",
+      "applies_to": "light product logo",
+      "verbatim": "The especially designed word LIGHT clearly shows it\u2019s a Light lager beer."
+    },
+    {
+      "what": "Never change the composition or colors of the logo in any way - this includes the typographic elements",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "all logos",
+      "verbatim": "change the composition or colors of the logo in any way."
+    },
+    {
+      "what": "Small use logos (simplified details) required when reproduction width is less than 35mm",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "all logos",
+      "verbatim": "small use in case the logo is less than 35 mm. wide, or is reproduced with a \u2018rough\u2019 printing technique"
+    },
+    {
+      "what": "Small logos also required when reproduction technology does not allow much detail (embroidery, brand-mark, embossing)",
+      "specificity": "qualitative",
+      "category": "sizing",
+      "applies_to": "all logos",
+      "verbatim": "The small logo is also best in case the reproduction technology doesn\u2019t allow much detail: e.g. embroidery, brand-mark, embossing."
+    },
+    {
+      "what": "Vertical logo versions required when application height exceeds 66mm threshold (for 0.0 and Light)",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "0.0 and light vertical logos",
+      "verbatim": "For applications >66mm"
+    },
+    {
+      "what": "Mono-colour (1 color) versions exist: black on white (positive) and white on black (reversed)",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "all logos",
+      "verbatim": "1 colour versions are available as black on white: positive (=D), and white on black: reversed (=E)."
+    },
+    {
+      "what": "The banner text area in original lager logo uses Heineken Dark Green",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "original lager logo banner",
+      "verbatim": "Banner in Heineken\u00ae dark green refers to an authentic ribbon."
+    },
+    {
+      "what": "The banner in 0.0 logo uses Pantone 294C (blue)",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "0.0 logo banner",
+      "verbatim": "Banner in Pantone 294C refers to an authentic ribbon."
+    },
+    {
+      "what": "Never use the horizontal logo vertically and never use the vertical logo horizontally - orientation of type must match logo version",
+      "specificity": "exact",
+      "category": "alignment",
+      "applies_to": "all logos",
+      "verbatim": "Never use the horizontal logo vertically, and never use the vertical logo horizontally."
+    },
+    {
+      "what": "Logo must always keep indicated clearance area from other elements",
+      "specificity": "exact",
+      "category": "spacing",
+      "applies_to": "all logos",
+      "verbatim": "ALWAYS KEEP THE INDICATED CLEARANCE AREA FROM OTHER ELEMENTS."
+    },
+    {
+      "what": "Do not use logos on background colors strange for the brand such as blue or red; isolate with a brand-appropriate color area",
+      "specificity": "qualitative",
+      "category": "color",
+      "applies_to": "all logos",
+      "verbatim": "use the logos on background colors that are strange for the brand (e.g. blue, red, etc). Create a Heineken\u00ae green area around the logo to isolate the logo from these background colors"
+    },
+    {
+      "what": "Heineken Green color specification: C85 M0 Y100 K30 / R19 G103 B11",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "all text and logos on green",
+      "verbatim": "HEINEKEN\u00ae GREEN C 85 M 0 Y 100 K 30 R 19 G 103 B 11"
+    },
+    {
+      "what": "Heineken Dark Green color specification: C85 M0 Y100 K55 / R0 G93 B31",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "original lager banner text area",
+      "verbatim": "HEINEKEN\u00ae DARK GREEN C 85 M 0 Y 100 K 55 R 0 G 93 B 31"
+    },
+    {
+      "what": "Heineken Red color specification: C0 M100 Y100 K0 / R255 G43 B0",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "star element in logos",
+      "verbatim": "HEINEKEN\u00ae RED C 0 M 100 Y 100 K 0 R 255 G 43 B 0"
+    },
+    {
+      "what": "Cool Gray 4C: C0 M0 Y0 K35 / R187 G188 B189 used for outlines and drop-shadows",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "logo outlines and shadows",
+      "verbatim": "COOL GRAY 4C C 0 M 0 Y 0 K 35 R 187 G 188 B 189"
+    },
+    {
+      "what": "Pantone 294C (blue): C100 M69 Y7 K30 / R27 G70 B119 used for 0.0 product",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "0.0 logo and text",
+      "verbatim": "PANTONE 294C C 100 M 69 Y 7 K 30 R 27 G 70 B 119"
+    },
+    {
+      "what": "Heineken Green ink recipe: 63.6% Pantone Green C, 27.3% Pantone Yellow C, 5.5% Pantone Black C, 3.6% Pantone Orange 021 C",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "all Heineken Green elements",
+      "verbatim": "63,6% Pantone Green C 27,3% Pantone Yellow C 5,5% Pantone Black C 3,6% Pantone Orange 021 C"
+    },
+    {
+      "what": "Horizontal logo variant for exceptional items with height-to-width ratio higher than 1:5",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "exceptional horizontal logos",
+      "verbatim": "For exceptional items with a height to width ratio higher than 1:5 a special horizontal logo has been developed."
+    }
+  ],
+  "meta": {
+    "brand_name": "Heineken",
+    "document_type": "Logo Guidelines (Heineken 360 Logo Guidelines 2019)",
+    "how_detailed_is_typography_section": "minimal",
+    "estimated_pages_on_typography": 0,
+    "notable_absences": [
+      "No named typeface/font family specified for any usage (body copy, headlines, communications)",
+      "No font weight or style specifications (bold, italic, regular, etc.)",
+      "No font size specifications or scale system",
+      "No line-height or leading specifications",
+      "No letter-spacing or tracking specifications",
+      "No paragraph spacing or text block layout rules",
+      "No heading hierarchy or typographic scale",
+      "No body copy typeface guidance",
+      "No web/digital font specifications or fallback stacks",
+      "No font pairing guidance",
+      "No text alignment rules beyond logo orientation",
+      "No capitalization or casing rules for body/headline text (only logo-level LIGHT and 0.0)",
+      "No typographic color (text color) guidance for communications beyond logo color specs",
+      "No guidance on font licensing or approved font sources",
+      "This document is exclusively a logo guideline - it contains zero dedicated typography pages; all type-related information is embedded within logo descriptions and refers only to the custom logotype, not to any communications typeface"
+    ]
+  }
+}

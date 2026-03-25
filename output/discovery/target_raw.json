@@ -1,0 +1,185 @@
+{
+  "typography_data_points": [
+    {
+      "what": "Helvetica Neue is Target's corporate font",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "Target's corporate font is Helvetica Neue."
+    },
+    {
+      "what": "Helvetica Neue is the preferred typeface for brand and corporate communication",
+      "specificity": "qualitative",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "Helvetica Neue is preferred for brand and corporate communication."
+    },
+    {
+      "what": "Helvetica Neue 85 Heavy is an approved weight",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "Helvetica Neue 85 Heavy"
+    },
+    {
+      "what": "Helvetica Neue 75 Bold is an approved weight",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "Helvetica Neue 75 Bold"
+    },
+    {
+      "what": "Helvetica Neue 55 Roman is an approved weight",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "Helvetica Neue 55 Roman"
+    },
+    {
+      "what": "Helvetica Neue 45 Light is an approved weight",
+      "specificity": "exact",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "Helvetica Neue 45 Light"
+    },
+    {
+      "what": "Four weight hierarchy shown: Heavy (85), Bold (75), Roman (55), Light (45) — displayed in descending weight order, implying a typographic hierarchy from heaviest to lightest",
+      "specificity": "visual_only",
+      "category": "hierarchy",
+      "applies_to": "all text",
+      "verbatim": "Helvetica Neue 85 Heavy / Helvetica Neue 75 Bold / Helvetica Neue 55 Roman / Helvetica Neue 45 Light"
+    },
+    {
+      "what": "Full uppercase and lowercase alphabets plus numerals 0-9 shown for each weight, confirming full Latin character set support required",
+      "specificity": "visual_only",
+      "category": "font choice",
+      "applies_to": "all text",
+      "verbatim": "ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 1234567890"
+    },
+    {
+      "what": "Target wordmark may appear in Target Red, black, or white only — restricting type color for the wordmark",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "wordmark",
+      "verbatim": "The Target wordmark may appear in Target Red, black or white only. It may not be shown in any other color."
+    },
+    {
+      "what": "Target Red is PMS 186 (spot) or 4/100/85/6 (CMYK) — the brand color used for typography",
+      "specificity": "exact",
+      "category": "color",
+      "applies_to": "wordmark and brand text",
+      "verbatim": "Target Red is PMS 186 for spot color and 4/100/85/6 for 4-color process."
+    },
+    {
+      "what": "The 'Pay Less' portion of the tagline cannot be set in a type size larger than 'Expect More'",
+      "specificity": "exact",
+      "category": "sizing",
+      "applies_to": "brand promise tagline",
+      "verbatim": "The \"Pay Less\" portion of the tagline cannot be used in a type size larger or a typeface bolder than the accompanying \"Expect More\" portion."
+    },
+    {
+      "what": "The 'Pay Less' portion of the tagline cannot be set in a typeface bolder than 'Expect More'",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "brand promise tagline",
+      "verbatim": "The \"Pay Less\" portion of the tagline cannot be used in a type size larger or a typeface bolder than the accompanying \"Expect More\" portion."
+    },
+    {
+      "what": "'Expect More. Pay Less.' is a singular statement and the two parts cannot be separated",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "brand promise tagline",
+      "verbatim": "It is a singular statement, and the two parts cannot be separated."
+    },
+    {
+      "what": "'Expect More. Pay Less.' should have a consistent appearance whether used independently or in a lockup",
+      "specificity": "qualitative",
+      "category": "restrictions",
+      "applies_to": "brand promise tagline",
+      "verbatim": "Whether it is used independently or in a logo lockup, it should have a consistent appearance."
+    },
+    {
+      "what": "'Expect More. Pay Less.' must stand out separately when embedded in a copy block",
+      "specificity": "qualitative",
+      "category": "hierarchy",
+      "applies_to": "brand promise tagline",
+      "verbatim": "\"Expect More. Pay Less.\" must stand out separately in the copy block."
+    },
+    {
+      "what": "'Pay Less' cannot be combined as the single word 'Payless'",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "brand promise tagline",
+      "verbatim": "The words \"Pay Less\" cannot be combined and used as the single word \"Payless\" or used in any manner that appears to be the single word \"Payless.\""
+    },
+    {
+      "what": "The Bullseye may not be used as a number, letter, any part of a letter, or as punctuation",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "logo in typographic context",
+      "verbatim": "The Bullseye may not be used as a number, letter, any part of a letter or as punctuation."
+    },
+    {
+      "what": "The Bullseye may be used in a sentence only if substitutable for the word 'Target'",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "logo in typographic context",
+      "verbatim": "The Bullseye may be used in a sentence only if it is substitutable for the word \"Target.\""
+    },
+    {
+      "what": "When using the Bullseye, no other items may touch or connect to it — implies spacing/clearspace rule affecting typography near logo",
+      "specificity": "qualitative",
+      "category": "spacing",
+      "applies_to": "text near logo",
+      "verbatim": "When using the Bullseye, no other items may touch or connect to it."
+    },
+    {
+      "what": "Legal line text is required when using Bullseye, Target wordmark, or 'Expect More. Pay Less.'",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "legal/fine print text",
+      "verbatim": "When using the Bullseye, Target wordmark or \"Expect More. Pay Less.\" you must include the following legal line: \"The Bullseye Design, Target and Expect More. Pay Less. are registered trademarks of Target Brands, Inc.\""
+    },
+    {
+      "what": "The registered trademark symbol is no longer needed on the Bullseye/wordmark",
+      "specificity": "exact",
+      "category": "restrictions",
+      "applies_to": "trademark symbols in text",
+      "verbatim": "The \u00ae mark is no longer needed."
+    },
+    {
+      "what": "The page dedicated to typography showcases Helvetica Neue in a large stacked display ('HEL VET ICA NEUE') suggesting it may be used in large-format display/headline treatments with line-broken stacking",
+      "specificity": "visual_only",
+      "category": "alignment",
+      "applies_to": "headlines",
+      "verbatim": "HEL VET ICA NEUE"
+    }
+  ],
+  "meta": {
+    "brand_name": "Target",
+    "document_type": "Corporate Brand Guidelines (2013 edition)",
+    "how_detailed_is_typography_section": "minimal",
+    "estimated_pages_on_typography": 1,
+    "notable_absences": [
+      "No specific font sizes or scale system defined",
+      "No line-height or leading specifications",
+      "No letter-spacing or tracking specifications",
+      "No paragraph spacing or margin guidance",
+      "No alignment rules (left, center, right, justified) specified",
+      "No text casing rules (uppercase, title case, sentence case) beyond visual examples",
+      "No web/digital font stack or fallback fonts specified",
+      "No guidance on italic usage (no italic weights listed)",
+      "No body copy vs. headline differentiation rules",
+      "No minimum font size specified",
+      "No accessibility or legibility guidance",
+      "No pairing rules (only one font family specified)",
+      "No guidance on font licensing or availability",
+      "No color contrast requirements for text",
+      "No hierarchy system beyond the implicit weight ordering (85/75/55/45)",
+      "No condensed or extended width variants mentioned",
+      "No guidance on type in digital/screen contexts vs. print",
+      "No kerning or optical sizing guidance",
+      "No maximum line length or characters-per-line recommendation"
+    ]
+  }
+}
